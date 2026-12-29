@@ -4,7 +4,7 @@
 
 **English · [简体中文](./README_ZH.md)**
 
-[![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com) [![Prompts](https://img.shields.io/badge/Prompts-132-ec4899?style=for-the-badge)](https://www.museaigen.com/gallery) [![Videos](https://img.shields.io/badge/Videos-120-0ea5e9?style=for-the-badge)](https://www.museaigen.com/gallery) [![Images](https://img.shields.io/badge/Images-12-f59e0b?style=for-the-badge)](https://www.museaigen.com/gallery) [![Topics](https://img.shields.io/badge/Topics-9-3b82f6?style=for-the-badge)](https://www.museaigen.com/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
+[![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com) [![Prompts](https://img.shields.io/badge/Prompts-139-ec4899?style=for-the-badge)](https://www.museaigen.com/gallery) [![Videos](https://img.shields.io/badge/Videos-127-0ea5e9?style=for-the-badge)](https://www.museaigen.com/gallery) [![Images](https://img.shields.io/badge/Images-12-f59e0b?style=for-the-badge)](https://www.museaigen.com/gallery) [![Topics](https://img.shields.io/badge/Topics-9-3b82f6?style=for-the-badge)](https://www.museaigen.com/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
 
 A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/>Click any cover thumbnail to watch the full HD result on our website and launch the prompt in one click.
 
@@ -49,17 +49,17 @@ Looking for a Muse account? Get one quickly via the link below:
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video"><img src="assets/topics/fashion-closeup-video.jpg" alt="Fashion Close-Up Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video">Fashion Close-Up Videos</a></strong> &nbsp;<code>14 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video"><img src="assets/topics/fashion-closeup-video.jpg" alt="Fashion Close-Up Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video">Fashion Close-Up Videos</a></strong> &nbsp;<code>16 prompts</code><br/>
       <sub>Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work.</sub><br/><br/>
       <a href="./topics/fashion-closeup-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video">🌐 Watch Online →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video"><img src="assets/topics/selfie-vlog-video.jpg" alt="Selfie Vlog Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video">Selfie Vlog Videos</a></strong> &nbsp;<code>44 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video"><img src="assets/topics/selfie-vlog-video.jpg" alt="Selfie Vlog Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video">Selfie Vlog Videos</a></strong> &nbsp;<code>46 prompts</code><br/>
       <sub>Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.</sub><br/><br/>
       <a href="./topics/selfie-vlog-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video">🌐 Watch Online →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video"><img src="assets/topics/boyfriend-pov-video.jpg" alt="Boyfriend POV Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video">Boyfriend POV Videos</a></strong> &nbsp;<code>18 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video"><img src="assets/topics/boyfriend-pov-video.jpg" alt="Boyfriend POV Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video">Boyfriend POV Videos</a></strong> &nbsp;<code>20 prompts</code><br/>
       <sub>First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments.</sub><br/><br/>
       <a href="./topics/boyfriend-pov-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video">🌐 Watch Online →</a>
     </td>
@@ -83,7 +83,7 @@ Looking for a Muse account? Get one quickly via the link below:
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/dance-choreography"><img src="assets/topics/dance-choreography.jpg" alt="Dance &amp; Choreography" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/dance-choreography">Dance &amp; Choreography</a></strong> &nbsp;<code>3 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/dance-choreography"><img src="assets/topics/dance-choreography.jpg" alt="Dance &amp; Choreography" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/dance-choreography">Dance &amp; Choreography</a></strong> &nbsp;<code>4 prompts</code><br/>
       <sub>AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.</sub><br/><br/>
       <a href="./topics/dance-choreography.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/dance-choreography">🌐 Watch Online →</a>
     </td>
@@ -102,7 +102,7 @@ Looking for a Muse account? Get one quickly via the link below:
 
 ---
 
-## 🎬 Fashion Close-Up Videos (14)
+## 🎬 Fashion Close-Up Videos (16)
 
 > Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work.
 
@@ -196,6 +196,30 @@ Negative prompt: face swap, facial distortion, hairstyle change, outfit color or
         <pre>9:16 continuous shot, real-time, with natural, slow movement. Use the earliest original vertical first frame generated in this chat as frame zero and as the character identity reference.
 
 The same adult woman wearing a white beret, a white knit scarf, twin black braids, and a blue wool coat, in the same snowfield, wooden cabin, and cold blue light. The existing first frame is a medium close-up with her body angled toward the viewer's left and her head turned back toward the camera. From 0–1.7s, at the pace of natural breathing, she slowly turns her shoulders and chin together toward the viewer's left by about 40 degrees — the gaze moves first, the face and shoulders follow, with a soft expression, revealing at most the side of her face. Around 1.7s the turn blends smoothly; then from 1.7–3.8s she slowly turns her shoulders and face back toward the camera while the camera operator steadily and evenly moves in by half a step to one full step. Her full face gradually drifts toward center, eyes around the upper third of the frame, the face in close-up taking up about two-thirds of the frame width, the white hat near the top of frame, the white scarf filling the lower part of the frame, holding a faint smile. Her white-gloved hands may come slightly toward the lower edge of the scarf with her arms, lifting and lowering slowly, never covering her face. From 4s onward, hold the continuing composition: faint smile, natural blinking, breathing. The movement should feel like shooting a slow-paced portrait in the snow — head turn and shoulder rotation at a continuous speed, braids swaying naturally and gently, one light side-turn and then back to center. Throughout, absolutely no full turn of the back, no spinning head toss, no bouncy or stop-start motion, no teleporting, no whip pans, no fast push-in, no speed ramps, no cuts, no subtitles, and no music.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/dark-european-room-cos-zoom-slow-motion"><img src="./assets/thumbs/dark-european-room-cos-zoom-slow-motion.jpg" alt="Dark European Room Cos Zoom Slow-Motion" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/dark-european-room-cos-zoom-slow-motion">Dark European Room Cos Zoom Slow-Motion</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/RaineLoveSecret/status/2136457612279546353">x.com</a></sub><br/><sub>#Portrait #Cinematic #Fashion</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/dark-european-room-cos-zoom-slow-motion"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>9:16 vertical, 12s realistic live-action short, 60fps silky slow-motion feel. Dark European-style room with arched window, crystal chandelier, vintage table lamp, dark wood cabinet; warm yellow side light, crushed blacks, high contrast, slight film grain. Replace the entire person per the reference image: blue-gray color-blocked short hair with straight bangs, blue-green eyes, black-and-white lace cat-ear headpiece, black lace dress with gold frog buttons and gold floral ornaments, white fluffy shawl, sheer black stockings, black high heels. Borrow only the reference video's scene, action, camera movement, and rhythm; the original person must not appear.
+
+Camera has pronounced speed ramping throughout: each segment starts with a rapid push-in or fast pan, quickly decelerates into a slow-motion hold near the pose, and uses fast whip-pan transitions between segments; no uniform push. 0-3.5s close-up of legs and skirt hem, sheer black-stockinged legs filling the right half, camera tracks rapidly up along the legs and slows at the hem. 3.5-5.5s quick push-in to an above-chest close-up; she lowers her head and eyes, a black lace-gloved hand slowly wipes a thin sword with a white cloth, wiping in slow motion, with a brief speed-up as the blade glint sweeps past. 5.5-8.5s fast pull-back to a wide shot; she sits on the dark wood cabinet with legs crossed and raised, one leg dangling with toe gently swaying, looks down then slowly raises her eyes to camera, and the camera quickly pushes in to her face and holds. 8.5-10s fast lateral pan across a side close-up of stretched, crossed legs on the tabletop, backlit rim light, decelerating at the end. 10-11.8s quick pan to a side medium shot; she sits sideways on the cabinet, one leg raised resting on the cabinet edge, hand on knee, profile gazing toward window light, vintage table lamp in the left foreground, slow push-in ending in a freeze frame. Coherent action; appearance, wardrobe, and scene stay consistent throughout.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/neon-flash-cut-fashion-mv-high-ponytail-closeup"><img src="./assets/thumbs/neon-flash-cut-fashion-mv-high-ponytail-closeup.jpg" alt="Neon Flash-Cut Fashion MV High Ponytail Close-Up" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/neon-flash-cut-fashion-mv-high-ponytail-closeup">Neon Flash-Cut Fashion MV High Ponytail Close-Up</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/sandmrk/status/2135711624485126390">x.com</a></sub><br/><sub>#Fashion #Close-Up #Hand Gestures</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/neon-flash-cut-fashion-mv-high-ponytail-closeup"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Muse Video 2 image-to-video, vertical 9:16, 15s single-segment direct output, 24fps; high-end realistic fashion film meets hyper-speed avant-garde music video, TRIGGER-style tension, dense rapid-cut cinematic imagery; no text, subtitles, or watermark. Reference is one character sheet; lock only identity, face, hairstyle, body, outfit: face per top-left close-up, complete features in every shot; fully strip gray studio background, flat lighting, 4-panel layout from final; relight for graphic live-action space. Character: original Japanese woman early 20s, traditional oval face, soft refined bone structure, clean jawline, high nose bridge, clear large eyes with soft eyeliner, natural pink lips, no freckles; black high ponytail with thin bangs and loose strands at cheeks, ponytail whips with strong inertia; slender curvy figure, long proportions, exceptionally long legs. Tight matte sharkskin-texture set, dark black-gray, no green: long-sleeve cropped top with wide low scoop neck showing collarbones, high-waisted full-coverage shorts; fine sharkskin scale texture, matte non-reflective, dark-gray thin piping; keep neckline depth as reference, never lower. Same face, ponytail, body, outfit throughout, zero drift across cuts; no CG doll look, deformation, or outfit changes. Real skin pores and fine texture, realistic rolling highlights on collarbones and skin; no beauty smoothing, no plastic look; face and body always natural. [Visual Style &amp; Palette] Four-color base constant: neon pink, metallic silver, fluorescent yellow, deep purple. Bold monochrome backgrounds, warped grids, liquid reflections, distressed print textures, sharp highlights, strong chromatic aberration, positive/negative inversion, glitch-art silhouettes over live action. Background and graphics switch almost every beat; subject always in true color, never swallowed by effects. [Camera] Ultra-wide fisheye, extreme perspective, violent Dutch angles, rapid push-ins, continuous snap zooms, high-speed orbit moves, whip pans. Interactive performance: peeking into lens, finger-flicking lens, grabbing camera. Face close-ups primary; full-body shots must fill frame. No static shots, monotonous action, or distant framing. Fearless expression, defiant gaze, aggressive yet playful body language; three-layer expression holds through fast cuts: eyes pinned to lens with defiance, one brow raised, half asymmetric smirk; real breathing and ponytail inertia, continuous non-stiff motion. [Flash-Cut Discipline] BPM 160, heavy beat every 0.375s, cuts on heavy beats. Many 1–3 frame ultra-short flash cuts on accents: eye close-up, tongue-out instant, fingertips, outfit lines, collarbone, skin highlights, feet, reflected light. Instant switches to B&amp;W, neon binary, fluorescent silhouette, negative inversion, intercut with clear normal face shots. Not continuous flicker—sharp image accents. If generation drops flash cuts, prioritize face close-up, leg kick, fingertips, eyes. [Shot-by-Shot] 0.0–2.0s: fluorescent yellow bg, subject in color. She suddenly pushes face into extreme close-up, fisheye distortion, face fills frame, ponytail whips aside; glares, raises one brow, slightly sticks out tongue; index and middle fingers point straight at lens, enlarged and deformed in foreground; hard cut to neon-pink flash frame as fingertips touch lens. 2.0–5.0s: metallic silver graphic bg. She twists body hard, lifts one leg high to kick lens, sole enlarged in foreground, ponytail whips; fingers flick lens as camera tilts into violent Dutch angle; looks back over shoulder with defiant smile; hyper-fast flash cuts of sharkskin back texture, collarbone, eye close-ups, each on heavy beat. 5.0–8.0s: extreme fisheye top-down; she steps forward toward lens with alternating feet, each foot blocking frame, hard cut when fully covered; immediate ultra-close face, she curls fingers in “come here” gesture and winks, camera rushes into face; deep-purple and silver flash frames intercut. 8.0–11.0s: rapid-fire hand gestures on beat, one action and angle per beat: finger heart instantly broken; point at lens and flick; bold two-hand gestures; tongue out then instantly retracted; one brow raised with unruly smile. High-speed orbit, snap zooms, repeated Dutch angles; ponytail and body whip with real inertia. 11.0–13.0s: climax; hyper-fast montage of face, eyes, fingertips, outfit lines, legs, reflections, intercut with B&amp;W print-style frames, neon silhouettes, fluorescent halftone, vivid full-color face close-up; cuts nearly beat-synced. 13.0–15.0s: VFX abruptly stop; clear face close-up on black bg, extreme stillness vs motion. She gazes into lens, tilts head slightly, ponytail hanging to one side, composed arrogant smile, visible breathing, loose strands moving; palm reaches toward lens and gradually covers frame, fading to dark on final accent. [Music &amp; Sound] BPM 160 experimental electronic: Hyperpop, Glitch Hop, industrial bass, Breakbeat; distorted sub-bass, piercing electronic tones, aggressive synth bass, sharp punchy drums, glitch FX. Gestures, camera moves, edits, VFX precisely beat-synced. Instrumental only; no singing, dialogue, narration, subtitles. [Prohibited] face swap, outfit change, outfit style/color change, green, glossy fabric, lower neckline, CG doll look, deformation, extra fingers, fused fingers, limb deformity, static monotonous wide shots, subject swallowed by effects, beauty smoothing, plastic skin, text, subtitles, watermark, burned-in shot numbers.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
@@ -344,8 +368,6 @@ All wind actions obey the same airflow by the lamp. Finest temple hairs lift fir
 Let slight frame sway transmit the breeze. Lamp top edge dips slightly, shoulders sink, head follows later. Camera operator subconsciously recenters face, always slightly behind breeze. Occasionally allow crown to exit frame or face off-center by half an eye width. At closest, a strand under eye passes very near lens, sweeping quickly along frame edge while pole behind barely sways.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/maid-twintail-bathtub-wink-video"><img src="./assets/thumbs/maid-twintail-bathtub-wink-video.jpg" alt="Maid Twintail Bathtub Wink Video" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/maid-twintail-bathtub-wink-video">Maid Twintail Bathtub Wink Video</a></strong><br/>
@@ -356,82 +378,14 @@ Let slight frame sway transmit the breeze. Lamp top edge dips slightly, shoulder
         <pre>A young East Asian woman with long straight black twintails, blunt bangs, big eyes, delicate makeup, fair skin, wearing a white lace maid-style dress with puff sleeves, white lace headpiece, white neck ribbon bow, white lace arm sleeves, and white thigh-high stockings, sitting on the edge of a white bathtub, legs dangling naturally, one hand holding her other arm, looking at the camera, bright soft indoor lighting, white blinds background, realistic photography, HD. Generate a 5-second vertical video: she smiles playfully and cutely, tilts her head slightly, winks once, phone-shot feel, no subtitles, light background music.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/snowfield-white-hat-rack-focus-turn"><img src="./assets/thumbs/snowfield-white-hat-rack-focus-turn.jpg" alt="Snowfield White-Hat Portrait: Rack Focus &amp; Turn" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/snowfield-white-hat-rack-focus-turn">Snowfield White-Hat Portrait: Rack Focus &amp; Turn</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Xiemaimai610/status/2132839823333576880">x.com</a></sub><br/><sub>#Portrait #Winter Snow #Close-Up</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/snowfield-white-hat-rack-focus-turn"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>[Base] Reference image as first frame and identity lock. Final 9:16 vertical, 1440x2560, 60 fps, 10.00s, 600 frames (first 0, last 599), timing from frame 0. Same young adult East Asian woman, same snowy outdoor daytime location, one continuous optical move. Max first-frame reference strength; silhouette, hat shape, scarf wrap, down-jacket cut, framing and exposure follow reference. If video ref is supported, align at 00.00s and use mid-clip for fixed identity and head-turn angle; first frame keeps the reference's original soft focus. Image-to-video only: use the clear sections below to continue face shape, brow/eye placement and lip shape.
-
-[First-Frame Composition]
-Vertical crop basically follows reference, with headroom above hat top and upper chest. White fur hat fully fills top; crown near top edge, brim over forehead, pile relief and wispy edge fibers visible. Blurred face center-left, nose bridge ~42% width, eye line ~28% height. Black mid-length hair falls left, along temple/outer cheek onto white scarf; right strands tuck behind ear and spread by shoulder. Below: white chunky cable-knit scarf wrapped twice, under chin/behind lips, a cream-white thick band across frame. Below that: muted cobalt down jacket with horizontal quilting and shoulder piping to bottom edge. Background vertical layers clear: narrow strip of snow-covered wooden shed and thick eaves snow at left; flat snowfield and a row of pale wooden structures right-of-center; pale blue-gray sky above. No railings, no crowd. First frame keeps only skin tone, eye-socket shadows and smiling lip shape; facial edges natural optical defocus; hat, scarf and jacket more legible than face. Depth: hat/scarf front, face middle, snowfield/wood eaves back.
-
-[Subject, Makeup/Hair, Wardrobe]
-On focus: soft oval face. Fair cool translucent skin, soft light-dark transitions on forehead, eye area, cheeks, nose tip. Brows dark brown-black, fine natural, slight arch. Deep brown eyes, slightly elongated, fine shallow upper-lid crease, level outer corners, faint redness under eyes/at corners, moist surface catchlights, dark lash roots. Nose bridge soft dimensional transition, small round highlight on tip. Lips muted warm rose-pink, fine lip lines, slightly fuller lower lip. Base expression relaxed open smile: early upper lip lifts, slight upper teeth, corners up naturally; mid smile slowly subsides; late fully relaxes, lips closed. Keep skin texture and light gradients, no smoothing. Lock brow-eye distance, cheekbone width, nose-base-to-upper-lip distance, jaw curve and original left-right asymmetry. In turn, far-side brow/eye-to-face-edge visible width shortens; near cheek continuous curved surface. Lashes follow real lids; moisture stays a narrow wet line on lower lid.
-
-Hair near-black mid-length, part slightly off-center, fine irregular roots, slight wave with real weight. Front: most hair falls frame-left over scarf and jacket lapel; right strands by shoulder, occasional short curl outside silhouette. Wind lifts strands of varying thickness: fine wisps drift from left across eyes/cheek/nose bridge, sometimes over upper lip, settle back to skin when wind stops. Hair softens off focal plane, sharpens on face, casts faint thin shadows on nose bridge/cheek. On turn, large hair mass lags half-beat, whips then falls back.
-
-White fur hat: plush beret shape, fuzzy surface, fine flyaway fibers at edge, about one-finger-width black hair showing front/back. Scarf: white chunky cable knit, wrapped two and a half times, clear vertical cable braid and nubby wool texture, thick around neck/jaw, long tail down left chest near frame edge. Jacket: muted cobalt blue (cool cobalt), horizontal quilting puffed ribs, shoulder piping, matte fabric with slight fine weave sheen, small dark inner layer at collar inner edge.
-
-[Light, Color, Lens]
-Overcast snow diffuse daylight, cool blue-gray overall, slightly low exposure but face not dark. Soft face key slightly upper-left near-axis; brightest forehead, nose bridge, cheekbones and nose tip, natural falloff to hairline, eye sockets and neck shadow; snow bounce gives cool-white fill under jaw. Pupil catchlights small clear; skin highlights not blown. Skin keeps warm beige-peach in cool environment, lips soft rose red, faint redness under eyes. Palette: snow cool white-blue, sky pale blue-gray, eaves warm wood brown, jacket cobalt, hat/scarf cream white, hair near-black. Occasional small round white bokeh in distance; warm reflection only on eaves edge. Turn lets lit cheek naturally withdraw; back darkens from orientation/occlusion, sky/background exposure continuous.
-
-Eye-level camera, medium-tele portrait compression; vertical frame leaves only two narrow depth strips of background. First half shed/snowfield fall to soft blobs. Focus first slides from background to eyes, then depth of field narrows; near eye slightly sharp, far eye/nose tip/lower lip soften with depth, forehead/nose-bridge hair briefly crisp. Push-in allows tiny handheld drift and slight focus breathing. Preserve realistic snow motion blur, soft highlights and shadow texture. Horizon near level; vertical drift follows handheld.
-
-[00.00–00.90] Rack-Focus Hold
-Near-static framing/exposure as reference. Subject faces camera, obvious foreground defocus, blurred face center-left as visual weight, hat/scarf/jacket as soft forms at different scales, smiling lip shape still locatable. Left eaves cool-white bright patch and right snowfield pale patch stable; background only tiny weight shift. Very light vertical drift.
-
-[00.90–01.80] Focus Reaches Eyes
-~00.90 eaves edge and scarf texture lose sharpness. ~01.05 forehead and eye sockets separate; 01.15 eyes/nose bridge discernible; 01.30–01.33 stable clarity on pupils, upper lids and cheek edges. During rack focus face size/position unchanged; focus emerges as texture progressively appears. Smiling lips clear; hat-edge wisps sway, one fine strand lands on nose bridge. ~01.30 eye centers ~34% and 46% width, eye line ~28% height, lower face edge mid-frame. Then slight pull-back/wide: eye distance shrinks to ~9% width, a little more space outside shoulders.
-
-[01.80–03.30] Medium Close-Up &amp; Smile Recedes
-~01.85 brief small lateral correction, subject still center-left, more hat fur upper-left. Eyes remain upper third. ~02.10–02.60 smile slowly recedes: corners relax, lip gap narrows, less teeth, restrained slight smile remains. ~02.60 eyes ~39%/48% width, nose tip between slightly lower, lip peak ~40% height. Small round white bokeh may appear back-right, ~4% width. After ~03.00 lips part slightly, head only slight fore-aft shift. Framing chest-up to slight hat-top crop; shoulders, quilted ribs, scarf tail remain in frame.
-
-[03.30–05.20] First Approach
-From 03.30 clear approach; tiny handheld corrections near 03.30/03.45/03.60 (face lifts or shifts sideways), then smooth forward move. ~03.90 chest-up medium close-up becomes head-and-shoulders close-up; eyes still upper half, gaze on lens, lips slightly open. Left-rear eaves slide out along outer edge, right snowfield blurs. ~04.20–04.90 fine strands cross forehead/brow arch then drop toward nose bridge. ~03.90 eye line lowers to ~34% height, eye distance grows to ~14% width; by 05.20 ~19%, scarf enters thicker from below.
-
-[05.20–06.60] Push to Face Close-Up
-Shoulders/upper chest gradually cropped out, face centered. Eyes/nose bridge first show tiny surface texture, lips slightly soft, thick scarf mainly below. Foremost strand crosses above nose tip, lightly veils one under-eye. Hat brim gradually cropped by top edge, only small cream-white patch remains. Smile fully reduced to slight closed-lip; only even breathing and slight jaw relaxation. ~06.60 eyes ~29%/50% width, eye line ~34% height; left dark hair keeps loose wavy edge, 2–3 close dark strands over nose bridge.
-
-[06.60–08.00] Three-Quarter Profile
-Nose tip/lip peak slowly shift frame-left, right cheek shows more lit area, right ear edge briefly visible through hair. Head turn gradual: nose direction changes first, jaw follows, pupils still glance back to lens. Near eye slightly larger, far eye compressed by perspective. Cool-white highlights on nose tip, cheekbone and lower lip redistribute with turn; shadow-side strands around jaw. Background shifts slightly with camera; left warm wood edge, right snowfield narrows to cool blue-gray strip.
-
-[08.00–08.90] Glance Back, Eyes Close
-Hold near-face position, face turned left, eyes still glance to lens from corners. Near eye slightly right of centerline, far eye left, eye line ~35% height, eye distance within 20% width. Hat brim/right hair out of frame; skin tone vs black hair forms light-dark divide. Nose-tip highlight, lower-lid texture, fine brows and lip micro-lines clear; cheek peach fuzz and highlight transition visible. One long strand arcs from left across nose bridge, tip trembles in wind. Scarf only half cable band visible below. ~08.15 check framing: far eye ~35% width, near eye ~55%, nose tip ~40%, lip peak ~75% height. ~08.40 lids lower, 08.60 gaze withdraws down-left, 08.75 eyes close naturally, chin tucks into scarf.
-
-[08.90–09.60] Turn Away
-Face from three-quarter to clearer left profile; nose tip/lips briefly crisp silhouette at left. ~09.05–09.20 turn accelerates, long right hair sweeps forward covering ear side and half face. Then shoulders/neck follow, scarf rises over jawline, body gradually turns away. ~09.40 only narrow profile visible behind hair, key light leaves forehead/eyes. Use slight directional motion blur so hair/shoulder/jacket lag naturally. Snowfield/eaves re-enter framing.
-
-[09.60–10.00] Back-View Hold
-Profile disappears behind black hair. Hair whips right with head turn, then settles slower on back. Shoulder line turns from angled to back; white scarf bright edge lifts, bottom-right leaves cobalt jacket corner and quilted ribs. After ~09.75 fully back to camera, back of head mid-frame, bit of pale blue-gray sky between crown and top edge, hat brim makes cream-white arc at back of head. Several fine strands extend from upper-right hair edge, black hair down back, snowfield/eaves return both sides. Last frame holds back-view snow pose, hair tips residual sway, shoulders/background nearly still.
-
-[Continuity &amp; Audio]
-First frame, post-rack-focus face, medium close-up, extreme close-up and back view = same person/time/optical move. Keep focus order, gaze position, scarf wrap, quilting direction and turn beats. Hair occlusion respects depth; pupils, highlights, nose tip, lips and skin texture move with 3D structure. Same hat shape, cable stitch, cobalt and snow color temp. After turn, shoulder arc/back-of-head size/hair-tip position maintain spatial continuity; scarf bright edge/back contour settle slowly. Natural audio: snow ambience, wind, fabric rustle; no music.</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/heiress-white-gown-try-on"><img src="./assets/thumbs/heiress-white-gown-try-on.jpg" alt="Heiress-Style White Gown Try-On" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/heiress-white-gown-try-on">Heiress-Style White Gown Try-On</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2133064565109973482">x.com</a></sub><br/><sub>#Portrait #Handheld</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/heiress-white-gown-try-on"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>Keep the woman's facial features exactly consistent with the original image throughout—same face, features, face shape, makeup, and hairstyle unchanged: long straight jet-black waist-length hair, diamond teardrop earrings, thin necklace, floral-branch diamond ring, and silver-white sequined wide-strap long gown all remain unchanged. Camera directly in front at eye level, like a friend filming her on a phone; mostly static with only slight handheld shake.
-She starts standing in a white living room, one hand lightly lifting the gown skirt, looking quietly at the camera and blinking slowly a few times. Then she lifts the skirt and walks slowly and gracefully two or three steps toward the camera, the gown swaying lightly with each step, sequins sparkling. She stops, raises her free hand, and gently tucks the long hair hanging over her chest behind her shoulder. Next, she turns her body slightly, glances back at the mirror behind her, then slowly turns back to face the camera. Finally, she releases the skirt, lets both hands rest naturally at her sides, tilts her head slightly to one side, a faint smile at the corners of her mouth, gazing gently at the camera. All movements slow, elegant, continuous and natural, like a casually shot video of her trying on a gown at home before an event.
-Long hair flows naturally with walking and hair-tucking; sequins on the gown, earrings, and ring shimmer with tiny glints in the light. Background: bright luxurious white living room—left: tall vase with white cherry blossom branches and white plush sofa; right: gold-framed floor mirror and off-white curtains; light marble floor; background slightly blurred. Soft bright natural daylight, even stable light, overall cool-white and off-white palette, clean and refined. Real phone-shot texture, realistic style.
-Avoid: facial distortion, face swap, changes in features/face shape/hairstyle, exaggerated expression, big laugh, large head turns, back to camera too long, looking down, face blocked, blurry face, disappearing earrings, deformed ring, deformed gown, smeared sequins, skirt clipping, extra hands/arms, malformed fingers, fingers merging into hair, twisted arms, stiff walking, too-fast movements, sudden motion changes, violent camera shake, light flicker, background jump cuts, cartoon, plastic skin, over-smoothing.</pre>
-      </details>
-    </td>
   </tr>
 </table>
 
-👉 **[View all 14 prompts in "Fashion Close-Up Videos" (+8 more) →](./topics/fashion-closeup-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/fashion-closeup-video)**
+👉 **[View all 16 prompts in "Fashion Close-Up Videos" (+10 more) →](./topics/fashion-closeup-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/fashion-closeup-video)**
 
 ---
 
-## 🎬 Selfie Vlog Videos (44)
+## 🎬 Selfie Vlog Videos (46)
 
 > Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.
 
@@ -455,6 +409,44 @@ Avoid: facial distortion, face swap, changes in features/face shape/hairstyle, e
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Generate a strict 10-second, 9:16 vertical, 24fps photorealistic front-facing phone selfie video. Daytime; a young adult East Asian woman sits in the window seat of a car's back row. Maintain one continuous handheld selfie perspective throughout: she starts resting her cheek on her hand looking at the lens, lets go and tilts her head, gazes quietly for a moment, suddenly leans her face super close to the camera, and finally bursts into laughter, pulling back and dipping her head while covering her mouth with her sleeve.  Subject and First Frame. Open directly in the cheek-resting pose. Camera sits near eye level angled slightly downward, leaving a bit of headroom and cropping at the upper chest. She has near-center-parted long straight dark brown hair with an uncovered forehead and both sides draping down her chest; the window side catches chestnut-brown highlights in the sun. Dark brown eyes, slender lashes, slightly upturned outer corners, warm light-pink eyelids, and natural rosy-red lips. Just below the outer corner of the eye on the left side of the frame sticks a tiny bright blue heart decal with faint glitter specks beside it. She wears a deep red wide-neck knit top with long ribbed cuffs covering half her palm, paired with a narrow black choker and two layered thin silver chains with tiny blue pendants.  Lighting and Space. Above is a beige-brown car headliner, behind her a brown seat headrest, and outside the window only a sliver of sky and blurred street. Low-angle warm sunlight slants into the cabin from front-left, brightening one side of her nasal bridge while casting a crisp shadow across the other. Thin hair shadows fall across her brow bone, outer eye corner, and cheek, shifting gently as she tilts her head. Lit cheek skin glows warm peach while shadows retain natural skin tone. Timed Action, Composition, and Expression: 0.00–1.25s: A red sleeve rises from the lower-left, her palm cupping that side's cheek and nudging the soft flesh slightly upward, creating a hint of asymmetry at her mouth corners. Chin tucked lightly, she looks up at the lens with closed lips. Keep this opening second calm with only minimal eye and handheld motion. 1.25–2.25s: She gives one light blink, opens her palm, and lets her fingertips slide down her cheek to her jawline before the red sleeve drops out of the lower-left corner. Her crown tilts slowly toward the right side of the frame, slanting her eye-line as long hair slides down beside her face. Once her hand clears, the black choker and layered silver chains come fully into view. 2.25–4.50s: Hold the tilted full-face close-up with the choker still visible along the bottom edge. She looks toward the lens, gaze occasionally dipping slightly as if checking herself on the phone screen. Her lips part gently; past the three-second mark, a faint smile flickers at the corners before she suppresses it. Hold this pose long enough to clearly show the blue heart under her eye and fine hair shadows across her face. 4.50–5.65s: She abruptly leans her face close toward the phone. In under a second, her forehead crosses the top border, shoulders and car window exit the frame, and her eyes, nasal bridge, and lips enlarge in turn. The red cuff and slightly curved fingers re-enter from the lower-left, knuckles resting lightly against the corner of her mouth while fingertips cast a small shadow onto her lit cheek. 5.65–7.65s: Reaches the closest position of the clip. Her nose tip sits dead center; the eye on the upper-left and its blue heart hug the edge while the other eye is partly cropped off. Below, only part of her lips, knuckles, and red cuff remain visible. Keep the slightly enlarged nose-tip perspective natural to close-up phone cameras. She holds open-eyed for an instant, then around 6.8–7.0s slowly squints and closes her eyes as her cheeks lift slightly, holding closed for half a beat. 7.65–8.40s: She pulls swiftly backward, bringing her full face, chin, and choker back into frame. Simultaneously, her face retreats out of direct golden sun into cooler cabin shade, erasing the sharp light-shadow split along her nose. Eyes still squinted shut, both mouth corners finally curl upward into a broad smile as her head dips downward. 8.40–10.00s: She covers her mouth with her hand wrapped inside the red sleeve, leaving her crescent-smiling eyes and nose tip peeking above her fingers. Head and shoulders bounce lightly twice with laughter while long hair drapes forward on both sides, partly framing her cheeks. In the final half-second, still laughing, her face tilts out toward the lower-left, revealing more of the brown headrest and bright car window on the right. End cleanly mid-motion.   Negative Prompts: hard cuts, multi-camera, orbiting camera, third-person view, uniform digital zoom, laughing at the start, exaggerated wide mouth, continuous lip-sync, blue heart switching sides, blue gems on both cheeks, floating necklaces, fingers clipping through lips, extra fingers, deformed nose tip, fisheye circular frame, plastic skin smoothing, ring-light catchlights, constant orange lighting throughout, heavy strobing, ending freeze-frame, fade to black, subtitles, watermarks.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/indoor-golf-simulator-one-take-vlog"><img src="./assets/thumbs/indoor-golf-simulator-one-take-vlog.jpg" alt="Indoor Golf Simulator One-Take Vlog" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/indoor-golf-simulator-one-take-vlog">Indoor Golf Simulator One-Take Vlog</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/AJCreatesAI/status/2136815660781150278">x.com</a></sub><br/><sub>#Selfie Vlog #Action #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/indoor-golf-simulator-one-take-vlog"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>A candid 15-second slice of real life, already in progress as the clip starts. Vertical 9:16 wide-angle self-recorded footage from a stationary lens on a fixed stand in a bright, clean, high-key modern indoor golf simulator bay, lit by even cool-neutral daylight and crisp white overhead LED panels (off-white acoustic wall panels, bright emerald artificial turf hitting mat with a single white golf ball, white simulator net screen on right; strictly no golf bag and no extra clubs). CRITICAL CAMERA LOCK: after a tiny half-second settling tap as her left hand releases the top edge of the stand, the lens stays 100% locked and motionless for the remaining 15 seconds—no pan, tilt, zoom, tracking, or handheld sway. Only the woman moves deeper into frame and back toward the fixed wide-angle lens while the room stays rock-steady.
+Use Image1 as reference for the East Asian young woman's exact facial features, high black hair bun with wispy forehead bangs, body proportions, fitted white short-sleeve V-neck polo, black pleated athletic skirt, white knee-high socks, and white low-top sneakers. Honest bright indoor natural camera texture, real unretouched fair skin, subtle grain, crisp neutral white balance, no beauty filter, no warm yellow tint.
+
+0-3.0s: In the first half-second, her left fingers release the stand edge with a tiny settling jolt and the vertical wide frame locks still. Already holding one metallic silver iron golf club down in her right hand, she leans close in the bright foreground to check framing (no glasses), lifts her left hand to tuck a wispy cheek strand behind her ear, blinks naturally with bright clear eyes, and gives a relaxed playful closed-lip micro-smile, one corner subtly curling up.
+3.0-6.0s: Straightening, she smoothly turns about 120 degrees away from the stationary lens—clearly showing her side profile and the back of her high black bun—and walks briskly about two meters back onto the green turf hitting mat, carrying the single iron in her right hand, so her full figure from head to white sneakers (white short-sleeve polo, black pleated athletic tennis skirt, white knee-high socks, white sneakers) is cleanly visible in the fixed wide frame as she steps beside the single white golf ball.
+6.0-11.0s: Standing sideways in full-body view with both hands on the iron, she aligns to the white ball, makes a smooth athletic backswing, and executes one crisp full swing—striking the ball cleanly toward the white simulator net screen on the right with a balanced natural follow-through. Holding her finish for a beat while watching the ball hit the right screen, she shows a satisfied closed-lip half-smile and slightly playful raised eyebrow.
+11.0-15.0s: Casually lowering the single iron in her right hand, she walks straight back toward the stationary lens until she fills the chest-up foreground again, leaning slightly in to inspect playback—revealing her exact unchanged front face. She casually smooths a stray strand near her cheek with her left hand, blinks naturally with a subtle pleased closed-lip expression, and reaches her left hand toward the edge of the fixed frame to stop recording right as the clip cuts cleanly mid-motion.
+
+Live sound: quiet enclosed indoor golf room tone, faint overhead AC hum, one tiny soft tap at 0.5s as she releases the stand, rubber sneakers stepping across artificial turf, the whoosh of a real golf swing, a crisp metallic strike on the ball followed a fraction of a second later by a solid muffled thump against the simulator net screen and soft bounce, then footsteps back toward the lens and light fabric rustle. No speech, no dialogue, no laughter, no music, no soundtrack. Natural 1x motion, bright clean neutral daylight exposure, no slow motion, no titles, no subtitles, no logos, no camera interface, no freeze frame at the end.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/maid-outfit-selfie-one-take-beat-video"><img src="./assets/thumbs/maid-outfit-selfie-one-take-beat-video.jpg" alt="Maid Outfit Selfie One-Take Beat-Synced Video" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/maid-outfit-selfie-one-take-beat-video">Maid Outfit Selfie One-Take Beat-Synced Video</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Clnenzy/status/2135756456435851687/history">x.com</a></sub><br/><sub>#Selfie Vlog #Portrait #Close-Up</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/maid-outfit-selfie-one-take-beat-video"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>[Specs] 9:16 vertical, 7.0s, 24fps, one continuous take, phone front-camera selfie angle, 1080×1920.
+[Character] Same face as the finalized base image.
+[Wardrobe] Conservative black-and-white maid outfit, skirt to mid-thigh; sheer white stockings, cat-eye green toenails visible through the sheer white, clear colorless fingernails.
+[Scene] Bedroom, black wood floor, sitting on the floor, blurred bed edge in background, warm light.
+[Composition] First frame half-body close-up, face fills upper half of frame; video opens low on the feet, ends on a facial close-up.
+[Beats] 0-1.5s camera stays low on the white-stockinged feet and legs on the black wood floor, cat-eye green toenails visible; 1.5-4s phone selfie angle slowly pushes in and rises along the body, passing the legs and maid outfit; 4-6s reaches the face — cool, aloof big-sister expression, cold distant yet vivid gaze, lips closed, no smile; 6-7s leans toward the lens, smiles, rolls her eyes at the camera and freezes.
+[Camera] Phone selfie perspective, slight handheld shake, focus breathing, real skin texture, no plastic skin smoothing.
+[Audio] Light electronic beat, no dialogue.
+[Avoid] No sharpened face or pointed chin, no face swap, no extra facial moles, no overly deep or asymmetrical aegyo-sal, no brownish/reddish/frizzy hair, no heavy makeup, no influencer face, no colored fingernails, no extra fingers, correct toe count, no subtitles or watermarks.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
@@ -561,8 +553,6 @@ No other people, mirror reflections, phone bezel, camera UI, subtitles, stickers
 Prioritize recognizable details across angles: moles under the eye, slightly uneven mouth corners and pale blonde brow-tail wisps stay in place. The ending close-up echoes the opening so the same face is instantly recognizable, and the shift from head-down pursed lips to relaxed smile is clear. The final eye flick is light, like sneaking one more grimace before recording ends. End naturally before she can fully collect the smile.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/urban-girl-daily-vlog-day-in-the-life"><img src="./assets/thumbs/urban-girl-daily-vlog-day-in-the-life.jpg" alt="Urban Girl Daily Vlog: Day in the Life" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/urban-girl-daily-vlog-day-in-the-life">Urban Girl Daily Vlog: Day in the Life</a></strong><br/>
@@ -614,40 +604,14 @@ Production Notes
 Generate in segments then stitch: B 8s, C 5s, D 7s, E 4s; D continues from C, with seamless milk-tea-cup occlusion transition. Retained real minor flaw: one line of small product-label text on the cup body (not subtitles).</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/car-selfie-gentle-smile"><img src="./assets/thumbs/car-selfie-gentle-smile.jpg" alt="Car Selfie Gentle Smile" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/car-selfie-gentle-smile">Car Selfie Gentle Smile</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2134239874442289311">x.com</a></sub><br/><sub>#Selfie Vlog #Portrait #Handheld</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/car-selfie-gentle-smile"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>0-3s: she looks at the camera calmly, blinks slowly, a few loose strands move gently. 3-6s: she tilts her head slightly and gives a faint, soft smile. 6-10s: she glances out the window briefly, then looks back at the camera relaxedly. Slight handheld selfie sway throughout, as if holding the phone at arm's length; the car moves slowly, street scenery glides past outside; soft overcast daylight, slow natural motion, consistent face throughout. Avoid: face distortion, changing or morphing face, identity change, deformed hands, extra fingers or arms, fast movement, flickering, warping background or car interior, sudden zoom, exaggerated expression.</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/luxury-closet-mirror-selfie"><img src="./assets/thumbs/luxury-closet-mirror-selfie.jpg" alt="Luxury Dressing Room Mirror Selfie" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/luxury-closet-mirror-selfie">Luxury Dressing Room Mirror Selfie</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2133782013228499304">x.com</a></sub><br/><sub>#Selfie Vlog #Portrait #Cinematic</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/luxury-closet-mirror-selfie"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>High-end mirror selfie video in a luxury hotel dressing room, warm golden lighting, marble walls, white bouquets and clothes racks in the background. A woman with dark brown wet slicked-back hair wears narrow black cat-eye sunglasses, pearl stud earrings and a pearl ring, in a caramel fur coat with a large fur collar, holding a silver phone to cover the lower half of her face for the mirror selfie.
-0–3s: she holds the selfie pose, tilts her head slightly, fingers lightly tapping the back of the phone.
-3–6s: she slowly lowers the phone, revealing her refined lower face and pale pink lips, with a slight smile.
-6–9s: with her other hand she pulls the sunglasses down a little and looks over the frames into the mirror, lazy yet confident gaze.
-9–10s: she adjusts her fur collar and turns away out of frame, the fur collar swaying gently with the movement.
-Warm cinematic light, clear fur detail drifting with motion, phone-shot texture, slight handheld feel, consistent face, elegant slow movements, high definition.
-Negative prompt: face distortion, deformed sunglasses, phone clipping, extra fingers, mirror reflection errors, flickering</pre>
-      </details>
-    </td>
   </tr>
 </table>
 
-👉 **[View all 44 prompts in "Selfie Vlog Videos" (+38 more) →](./topics/selfie-vlog-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/selfie-vlog-video)**
+👉 **[View all 46 prompts in "Selfie Vlog Videos" (+40 more) →](./topics/selfie-vlog-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/selfie-vlog-video)**
 
 ---
 
-## 🎬 Boyfriend POV Videos (18)
+## 🎬 Boyfriend POV Videos (20)
 
 > First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments.
 
@@ -716,6 +680,75 @@ Both segments are continuous one-take shots internally, with a direct hard cut a
       </details>
     </td>
     <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/caught-filming-ambiguous-moment"><img src="./assets/thumbs/caught-filming-ambiguous-moment.jpg" alt="Caught Filming an Ambiguous Moment" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/caught-filming-ambiguous-moment">Caught Filming an Ambiguous Moment</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/DeepWhiteAI/status/2135298990547894740">x.com</a></sub><br/><sub>#Boyfriend POV #Handheld #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/caught-filming-ambiguous-moment"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Create a 15-second, 9:16 vertical live-action realistic lifestyle short video in first-person phone candid POV, with a private-life recorded feel and subtle ambiguous intimacy.
+
+The reference image only locks the woman’s face, outfit, hairstyle, and environment; it is not the video’s first frame. At the start, she is head down working intently, completely unaware of the camera.
+
+[Character]
+Adult woman with refined features, cool aloof air, black low bun, loose strands framing both cheeks, thin gold-rim glasses, loose black shirt, natural makeup, focused expression, mature intellectual big-sister aura.
+
+Nighttime private living room: beige curtains, cream sofa, white round table with laptop, clear glass water cup, and phone. Warm yellow indoor light mixes with cool white laptop screen light; quiet and comfortable.
+
+[00-05s | Secret observation]
+Camera on the sofa diagonally opposite, using phone telephoto lens, slight blurred foreground occlusion at frame edges, as if the shooter is stealthily raising the phone to film her.
+She leans slightly forward, eyes fixed on the laptop, fingers typing naturally, eyes shifting subtly with screen content, brows occasionally slightly knitted.
+Screen light reflects on her glasses and cheeks; she has no idea she is being filmed.
+
+[05-10s | Slow zoom in]
+Camera slowly performs phone digital zoom, from medium half-body shot to facial close-up, with very slight handheld shake and autofocus shifts.
+She lifts her index finger to gently push up her glasses, tucks the loose strand by her cheek behind her ear, and keeps watching the laptop.
+Calm, focused, lips relaxed, occasional blinks, steady breathing.
+Just as the lens gets closer, the shooter accidentally makes a faint sound.
+
+[10-15s | Sudden discovery]
+Her typing stops abruptly.
+Her eyes lift quickly, then her head rises slightly, and she looks directly into the camera.
+The shift from focused work to realizing someone is secretly filming must be fast, natural, and real.
+She stays silent and holds eye contact for two seconds, brows slightly raised, gaze carrying scrutiny, confusion, and faint pressure.
+The shooter seems guilty at being caught; the camera jolts slightly.
+Still looking at the lens, she shows an almost imperceptible smile and asks softly in a cool, lazy voice:
+“拍我干嘛？” (What are you filming me for?)
+Immediately the camera hastily tilts down, briefly sweeps across the tabletop, and ends naturally.
+
+[Style]
+One continuous take throughout; no scene or camera-position cuts. Real phone rear-camera candid texture, slight hand tremor, imperfect framing, real digital zoom, slight low-light noise, auto-exposure shifts, shallow depth of field, natural lifestyle lighting.
+Emphasize the instant she suddenly looks up into the lens, with strong immersion and a caught-red-handed heartbeat feel.
+She must not look at the camera in the first 10 seconds; discovery happens only in the final 5 seconds.
+
+[Sound]
+No background music. Keep quiet room tone, keyboard taps, fabric rustle, soft breathing. The final Chinese line is clear and natural, lip-synced, in a cool intellectual voice with a hint of a smile.
+
+[Negative constraints]
+No reference image as first frame; no direct gaze at camera at the opening; no early discovery of the camera; no posed acting; no exaggerated surprise; no frequent smiling; no mechanical head turns; no cinematic camera moves; no face morphing, disappearing glasses, over-smoothing, subtitles, or watermarks.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/gym-first-person-interactive-vlog"><img src="./assets/thumbs/gym-first-person-interactive-vlog.jpg" alt="Gym First-Person Interactive Vlog" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/gym-first-person-interactive-vlog">Gym First-Person Interactive Vlog</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/DeepWhiteAI/status/2135019139454620095">x.com</a></sub><br/><sub>#Boyfriend POV #Selfie Vlog #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/gym-first-person-interactive-vlog"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Create a 30s 9:16 vertical live-action realistic fitness vlog with a flirty, ambiguous mood, strong eye contact and first-person romantic feel; the viewer is her gym buddy training with her.
+[Reference rules] The uploaded image is only a reference for the adult woman's identity, facial features, hairstyle, body proportions, outfit and gym environment. Do not use it as the first frame or replicate its standing pose, action or composition. Start with a newly designed dynamic shot. Keep her refined features, long dark-brown curly hair, thin metal-frame glasses, white flower earrings, gray red-stripe activewear and white sneakers. Personality: confident, slightly mature 'big sister' aura, cool exterior, sweet smile; she enjoys camera interaction, teases the viewer and has natural flirty eye contact.
+[01 | 00-07s Gym: sudden approach] Open on an extreme close-up of her face. First-person POV, as if the viewer is sitting on a gym bench. She suddenly bends down from above toward the lens; strands of dark-brown hair fall on both sides, glasses reflecting strip lights. She gently pushes up her glasses with an index finger, looks down into the lens, raises a brow, smiles slowly and pauses half a second. Smiling softly: 'Why do you keep looking at me?' She leans closer and lowers her voice: 'Are we still working out?' She laughs, straightens up, backs away and gestures for the viewer to follow. Phone 0.5x ultra-wide, strong perspective shift, realistic slight handheld shake, feeling of being suddenly caught by her.
+[02 | 07-15s Dumbbell area: deliberately distracting] Quick cut to the dumbbell zone. Open with a ground-hugging ultra-wide low angle; white sneakers step past the lens, camera lifts fast with the movement and captures her picking up dumbbells. Cut to a 45-degree side-front medium shot: she holds light dumbbells and does alternating curls; hair now in a high ponytail, loose strands by her cheeks. While training, she looks through her glasses at the lens with a teasing smile: 'Count for me.' After two reps she suddenly looks at the viewer: 'What number was that?' Pause 0.6s, tilt her head slightly, with an I-knew-it expression: 'I knew you weren't counting.' Quick push-in to her face, catching the raised brow, light laugh and brief eye contact.
+[03 | 15-23s Yoga mat: close challenge] Cut to a quieter stretching area. Phone placed in front of the yoga mat at floor-level ultra-low angle; she faces the camera in a plank, framing her face, arms and full posture. Light sweat on her forehead, cheeks slightly flushed, loose strands falling, breathing faster. She looks up into the lens with a slightly challenging smile: 'Dare to compete with me?' Cut to a close-up of her eyes and face, holding eye contact: 'Whoever looks away first loses.' She stares seriously for two seconds, then laughs first, looks down and shakes her head lightly. Natural micro-expressions, flirty mood and a small private rapport.
+[04 | 23-30s Workout over: coming tomorrow?] First-person handheld camera in front of the gym mirror wall, background lights softly defocused. She has just finished; a white towel over her shoulder, clear water bottle in hand, flushed cheeks and natural workout sweat. She drinks, notices the camera is still filming, smiles, walks closer and reaches to take the phone; realistic handoff shake. Switch to close front selfie view. She brings her face close to the lens, looks at the viewer, voice gentler: 'You did well training with me today.' Pause half a second, slight brow raise: 'Coming again tomorrow?' Then a slightly smug smile, softly: 'Then it's a deal.' She blinks lightly, covers the lens and the image naturally fades to black.
+[Photography] High-pretty fitness blogger, private gym-buddy POV, flirty interactive short video, authentic iPhone footage, native social-media feel. Boldly use 0.5x ultra-wide, floor-level low angles, sudden face-to-lens closeness, first-person POV, fast push-ins, side tracking, focus pulls, handheld camera handoff and foreground-occlusion transitions. Emphasize distance changes as she enters camera space; strong contrast between wide views and extreme close-ups. Abundant real eye contact: she seeks the lens, occasionally looks off-camera, then returns. Dark gray-black premium gym, cool white strip lights, soft rim light, real skin texture, slight sweat highlights, natural post-workout flush, physically realistic hair movement.
+[Sound] Young adult female Mandarin original voice, sweet with a slightly low, lazy mature 'big sister' tone, like chatting alone with a familiar crush. Natural breath, pauses, light laughs and emotional shifts. Voice feels close in close-ups; lip sync strictly matches Mandarin lines. BGM: lightly flirty R&amp;B, soft electronic drums, bass, ~100 BPM. Keep real breathing, equipment clinks, fabric rustle and footsteps. BGM automatically lowers when she speaks close to camera.
+[Negative] No reference image as first frame, no copying its static stance, no slow photo zoom, no PPT-style animation, no face swap, disappearing glasses, outfit changes, facial drift, limb distortion, equipment clipping, abnormal fingers, over-smoothing, plastic skin, stiff acting, exaggerated flirty smile, mechanical narration, all slow motion, subtitles or watermarks.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/christmas-car-toe-tap-fashion-video"><img src="./assets/thumbs/christmas-car-toe-tap-fashion-video.jpg" alt="Christmas Car Toe-Tap Fashion Video" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/christmas-car-toe-tap-fashion-video">Christmas Car Toe-Tap Fashion Video</a></strong><br/>
       <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/dannywayli/status/2133731424809468034">x.com</a></sub><br/><sub>#Fashion #Close-Up #Night</sub><br/>
@@ -763,8 +796,6 @@ Simple fashion electronic beat: light early, intensity rises at 3.10 toe lift, ~
 Forbidden: door/steering wheel swapping sides, car moving, changing seats, extra foot or hand, tights disappearing, shoes, cup duplication or splatter. No cut before full occlusion, camera through car body, roll rocking back/forth, post-reveal transition, face swap, subtitles, watermark or platform UI.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/cyber-girlfriend-night-walk-pov"><img src="./assets/thumbs/cyber-girlfriend-night-walk-pov.jpg" alt="Cyber Girlfriend: Night Stroll POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/cyber-girlfriend-night-walk-pov">Cyber Girlfriend: Night Stroll POV</a></strong><br/>
@@ -775,33 +806,10 @@ Forbidden: door/steering wheel swapping sides, car moving, changing seats, extra
         <pre>Referencing Image 03 for identity and Image 01 for composition/lighting. Maintain strict consistency in bone structure, eyes, nose, and lips across frames 04, 06, 08. 22-year-old East Asian female, slim, oval face, soft forehead, clear almond eyes, slightly upturned outer corners, defined lashes, fine dark brown eyeliner, subtle pink aegyo-sal, small upturned nose, rose-bean-paste lips, clean semi-matte makeup. Black center-part straight hair, one side tucked behind ear, other draping chest, cream lace dress. Setting: Busy Chinese pedestrian street at night, red signage, purple neon, warm streetlights, lit shops. Lighting: Dynamic red-orange store lighting scanning across face, neck, and hair edges, natural skin-to-ambient color transition, realistic backlight shadows. Camera: 9s handheld phone selfie, portrait orientation, 45cm distance, eye-level, tilted downward. Positioning: Girl (70% of frame, left/center), boy (right, shoulder/jaw only visible). Action: Walking side-by-side, natural camera shake/drift, 0-9s: attentive listening, talking, shy smile, lingering gaze. Quality: Amateur night phone video, film grain, slight motion blur, semi-matte skin with visible pores. No excessive blinking, robotic movement, or glossy skin.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/late-night-bedtime-selfie"><img src="./assets/thumbs/late-night-bedtime-selfie.jpg" alt="Late Night Bedtime Selfie" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/late-night-bedtime-selfie">Late Night Bedtime Selfie</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2132514969149464652">x.com</a></sub><br/><sub>#Portrait #Handheld #Selfie Vlog</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/late-night-bedtime-selfie"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>Consistent character face and features throughout. POV selfie, girl lying sideways on bed, face pressed against a white fluffy pillow. Handheld phone, slight motion, fixed distance. She looks drowsy, blinking slowly, rubbing her face into the pillow, gripping it for comfort. Eyes close briefly then open, looking sleepy. Faint, sleepy smile, gentle gaze. Slow, natural, everyday night-time vlog style. Long dark brown hair, soft stray hairs moving with breath. Wearing off-white plush pajama with lace collar. Warm cozy bedroom, bedside lamp on, cup and skincare items visible. Seoul city night lights through window, twinkling, white curtain swaying. Soft dim warm lighting, authentic smartphone texture, slight film grain, photorealistic. No facial distortion, no morphing, no expressive over-acting, no rapid movement.</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/candlelit-hotel-bed-lazy-gaze"><img src="./assets/thumbs/candlelit-hotel-bed-lazy-gaze.jpg" alt="Lazy Candlelit Gaze on Hotel Bed" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/candlelit-hotel-bed-lazy-gaze">Lazy Candlelit Gaze on Hotel Bed</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2132403983180525605">x.com</a></sub><br/><sub>#Boyfriend POV #Close-Up #Handheld</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/candlelit-hotel-bed-lazy-gaze"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>Maintain strict facial consistency with the original image throughout—the exact same face, features, face shape, makeup, and hairstyle, keeping the delicate silver double-layered collarbone necklace and white satin strapless dress unchanged. She lies half-prone on a fluffy white bed, her head resting on her arm. Static camera with subtle handheld shake.
-At the start, she looks quietly at the camera, blinking slowly and naturally a few times with a languid gaze. She then slowly lowers her eyes as if drowsy, pauses briefly, and gently lifts her gaze back to the camera. Next, her hand resting on the duvet lifts gently to tuck a loose strand of hair beside her face behind her ear, returns to the duvet, and her fingers lightly grip the soft fabric. Finally, she nuzzles her head slightly against her arm to settle into a more comfortable pose, a faint smile slowly forming at the corners of her lips as she gazes quietly and tenderly at the camera. All movements are slow, smooth, and natural.
-Loose strands of hair by her face stir gently with her breathing. On the background nightstand, a candle flame flickers softly, casting subtle wavering light on the wall beside a glass of water and a small bouquet of white flowers. Dimly lit nighttime hotel room with her face softly illuminated. Authentic smartphone footage texture, subtle grain, realistic style.
-Avoid: facial distortion, face swap, altered features or face shape, exaggerated expressions, laughing out loud, large head turns, lifting head, getting up, rolling over, obscured or blurry face, extra hands, deformed fingers, fingers merging into face, twisted arms, dress deformation, missing necklace, overly fast or abrupt motion, heavy camera shake, unstable lighting, cartoon, plastic skin, over-smoothed skin.</pre>
-      </details>
-    </td>
   </tr>
 </table>
 
-👉 **[View all 18 prompts in "Boyfriend POV Videos" (+12 more) →](./topics/boyfriend-pov-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/boyfriend-pov-video)**
+👉 **[View all 20 prompts in "Boyfriend POV Videos" (+14 more) →](./topics/boyfriend-pov-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/boyfriend-pov-video)**
 
 ---
 
@@ -1262,7 +1270,7 @@ Shot 3 | Second Eye Contact in Bright Skylight: Clean cut to a tighter facial cl
 
 ---
 
-## 🎬 Dance & Choreography (3)
+## 🎬 Dance & Choreography (4)
 
 > AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.
 
@@ -1303,6 +1311,100 @@ No music, sound effects, dialogue, speaking mouth movements, subtitles, or water
       </details>
     </td>
     <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/hallway-door-hand-gesture-dance"><img src="./assets/thumbs/hallway-door-hand-gesture-dance.jpg" alt="Hallway Doorway Hand-Gesture Dance Short" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/hallway-door-hand-gesture-dance">Hallway Doorway Hand-Gesture Dance Short</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/SilasThorne25/status/2135992987541025024">x.com</a></sub><br/><sub>#Dance #Hand Gestures #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/hallway-door-hand-gesture-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Generate an 8.70-second live-action vertical phone short, 9:16, 720x1280, 30 fps, 261 frames, one continuous take. A slender young adult woman with long light golden-blonde curly hair, two white satin ribbons, a black puff-sleeve top and black lace mini skirt stands before a closed gray metal door covered with notices, looking up at a phone held slightly higher, performing a hand-gesture dance to bright playful electronic music. She opens already bent sideways with head tilted, hands low and pressed together on one side, then swings to the other side. She touches her face with two index fingers, spreads all ten fingers, rests her fists under her chin; then one hand stays on hip while the other moves from cheek to temple, overhead, and back beside the face. At the end she sends a tiny fingertip heart toward camera and cuts as her left eye closes and lips slightly pout. All left/right are audience-view: screen-left is her right; screen-right her left. Same rule for left/right eye. In the second half the screen-left hand always stays on hip; screen-right hand performs the figures. F000 is first frame, F260 last. Time/action labels control performance only; keep image clean.
+
+CAMERA &amp; FRAMING
+Phone held vertically directly in front of her, lens slightly above eye level, shooting downward. Show crown, upper shoulders, shoes, and floor tiles before the door. She leans forward from the waist toward camera; face nearer than feet, head/shoulders clearer, legs/feet narrower. Preserve wide-angle close full-body phone perspective, with only mild perspective shift at face edge/doorframe. She stays centered, gaze slightly upward. Both black shoes visible and together, toes near bottom edge, occasionally slightly cropped. Using image top-left origin: center seam of feet on vertical centerline. Top of head ~17–19% from top; eyes ~30% height; chin ~40%; skirt hem ~75%. Keep door surface above head clear; even highest wrist lift leaves a gap. When elbows open, loose black sleeves may touch left/right edges, especially raised right sleeve. Keep same shooting distance; actions enter/exit frame naturally. Only slight handheld float; background shifts slightly at first side change then steadies; doorframe, papers, tiles drift a few pixels. Final reach: camera stays put.
+
+SPACE &amp; LIGHT
+Background: closed dark-gray flat metal door fills center/right. Screen-left: light wall tinted violet, slightly protruding doorframe, a thin hanging cord and a column of small blue stickers. Vertical black lock on left; briefly visible when she leans right at start. Bright thin metal threshold slopes down-right. Gray square floor tiles with fine grout; near feet and lower-left show violet-gray cast shadows. Above door slightly right: horizontal blue-frame white sign with blurred text. Behind hair left: horizontal white paper; right: small red-orange/dark-blue graphic; beside it a larger vertical pink-orange notice with dense lines, lower-right corner folded, small tape. Right hand and its shadow pass across notice; when hand lowers, lines reappear. Ordinary hallway realism, paper sizes/colors readable but text unreadable. Blue-violet ambient light; deepest color on left wall, sleeve shadows, doorframe, near feet. Focused soft fill from camera makes cheeks, nose bridge, backs of hands pale peach-pink; small warm-gold highlight on crown. Faint warm reflection on right door. Hand near door casts dark contour slightly right; reaching forward widens/softens shadow. Face brighter than background; black clothing retains tonal separation. Mild phone beauty softness; lashes, hair strands, nail tips, ribbon edges clear; short motion blur at fingertips during fast wrist turns. Focus stays on eye plane. Spreading palms: nearer nail tips slightly soft; hair and collar still visible through finger gaps. Raised right hand: shadow fingers separate/close on door; two horizontal fingers cast darker shadow on notice. Final reach: focus stays on face, hand slightly soft, tiny eye catchlight clear. Last frame shows crossed fingertips and slightly puffed cheek.
+
+CHARACTER, HAIR &amp; WARDROBE
+Same slender adult woman with narrow shoulders. Small oval face, soft jawline, slightly pointed chin, pale pink blush. Light brown fine brows under bangs; dark eyes with clear catchlights, defined upper lashes, slight dark winged liner. Slim nose bridge, small glossy nose-tip highlight, rose-red lips with slight gloss. Smile: shallow upper-lip curve, corners lift gently. One-eye wink lifts same-side cheek, other eye keeps contact. Pout: corners relaxed, lip center projects slightly, natural jawline. Very light honey-blonde hair, pink-beige in shadow. Loose crown; small side sections twisted back and pinned; fine long strands before ears. Thin bangs part into small gaps at center, tilt with head. Long hair in two sections over chest, loose water waves past shoulders, curled ends to waist, leaving tie visible at center. White narrow satin ribbon behind each ear, falling along outer hair edge, ends at slightly different heights. Satin alternates bright white and violet-reflective side; sleeve cuffs can lift ribbons then they slip down. Black pointed-collar top with thin long matching satin tie, knot snug at collar, tie flat to waist/abdomen. Waist gathered, puffed shoulders/long sleeves, subtle black damask. Fitted wrists with soft flared ruffle cuffs, covering part of back of hand when lowered. Layered black mini skirt flares slightly, irregular lace hem. Thin black ties hang at sleeve/skirt sides, longest swing to knees. Lower calves in fitted black sock cuffs, black round-toe platform shoes. Long slender fingers, slightly long pale-tipped nails.
+
+BODY RHYTHM &amp; GESTURE DETAILS
+Put dance energy in short sequential shoulder-elbow-wrist actions. Opening low hand swing is widest: hips send one way, hands the other, soft counter-twist between shoulders and hips. Back to center: balls and heels firmly planted, knees soften then extend, shoulders bob. After hand on hip, weight shifts only slightly between feet. Overhead lift lengthens waist side; return to face re-centers torso. Body naturally supports arm weight. Hands near face: pads touch skin only. Small half-heart read by gap between thumb and four fingers; horizontal V by two separated long fingers; large half-heart overhead by shoulder-to-fingertip curve; final tiny heart only by crossed thumb/index. Each shape change: previous pose releases first, wrist changes angle, fingertips settle. Fingertips move slightly fast just before arrival, then soft stop. When hands stop, gaze, lip corners, hair ends still move.
+
+MUSIC &amp; ACTION LANDINGS
+From frame 1, bright playful electronic dance track, ~128 BPM. Short bouncy kick, high nasal toy-trumpet-like short samples alternating high/low, light plucked notes and crisp claps between. Opening two low hits support body side-switch and hands parting. After face touch, low end opens space; high short phrases go sparse to dense with rapid repeats matching palm spread and fists closing. ~3.04s kick returns, then every ~0.47s. Right hand lands near cheek/temple/cheek/temple/cheek at 3.04, 3.52, 3.98, 4.46, 4.93s. Then high-turn lifts hand stepwise. Beats accent temple 5.40s, hairline 5.86s, first crown tap 6.34s, then small rebound. Ending follows kicks ~7.27, 7.73, 8.20s for cheek, horizontal fingers, closing fingers. Hand may arrive slightly early; eye changes on beat. Original speed; no dialogue, narration, footsteps, extra heart sound effects.
+
+0.000–0.133s | F000–F003 | tilted-head look to camera
+First frame already in pose. Shoes parallel forward, inner edges almost touching, knees together slightly bent, hips slightly right. Torso leans forward, shoulders offset left: screen-left shoulder higher, right lower. Crown right, chin left, eye line slopes down-right, cheek near right shoulder, looking up at lens with small smile. Arms lowered close in front, black cuffs overlap above left knee, fingertips down peeking below skirt hem around 1/3 frame width. Tie shifts left, long hair hangs forward over shoulders. First frames only slight sink of fingertips/shoulders, making clear both eyes open.
+
+0.133–0.467s | F004–F013 | low swing to other side, left eye closes
+Screen-left eyelid closes first; by ~0.20s left eye shut, right eye on lens, smile held. Crown travels right through center to left; chin counters to right. Shoulder line levels then left lower. Hands together sweep from in front of left leg below hem across between knees to outside right leg. Wrists loose, exposed fingertips like pendulum tip, stay low. Hips send left, chest/hands right, knees dip in place. Head tilts first, then hair/tie follow; right hair ends flare from shoulder.
+
+0.467–0.833s | F014–F024 | hold beat on right
+Crown left, face to camera, right mouth corner raised, left eye still closed. Hands near outside upper right knee ~70% width, fingers down. Body curve from lifted skirt at left through narrow waist to low hands at right. ~0.53s skirt opens widest left; black lock peeks behind left shoulder. Tie end swings right with inertia; left white ribbon slides diagonally over black sleeve. After hands stop, tie falls back first, long black skirt ties sweep later across knees. At end knees soften again, head starts centering, other eye briefly squints.
+
+0.833–1.133s | F025–F033 | release, arms lift along outward arc
+Fingertips part from lower right. Screen-left hand sweeps left across knees first; right hand opens outward from its spot; both separate low. ~0.97s both eyes reopen, face centers, tiny closed-mouth smile. Torso lifts slightly from side-leaning forward pose, knees extend a little. Elbows bend, hands scoop up sides, passing hips to waist/ribs, right hand slightly ahead. ~1.03s cuffs farthest apart, left hand briefly touches frame edge. Voluminous black sleeves puff; wrists turn inward as hands rise diagonally toward respective mouth corners.
+
+1.133–1.667s | F034–F049 | two index fingers touch cheeks
+Forearms snap inward, elbows down, wrists near collar sides. Each hand extends one index finger, thumb over curled other three. ~1.23s fingertips pass hair strands, 1.27s near cheeks, 1.30s both pads touch just above/outside mouth corners. Backs of hands face camera/outward, index fingers angle up-inward; full smile visible between tips. Head tilts more right, screen-left fingertip slightly higher with face; eyes wide, calm gaze to lens. Fingers hold until ~1.63s. Cuffs still; long black ties still fly: screen-left ties whip out of frame around 1.40s, right ties split into diagonals at different heights by skirt. Then fall inward, sway by legs. White ribbons slip from hair to outer forearms; black tie hangs between elbows. Sudden stop shown by flying ties; face/fingers just lightly touch.
+
+1.667–2.100s | F050–F062 | release cheeks, ten fingers bloom
+Smiling lips part first, small upper teeth, mouth becomes small O. Index fingers leave cheeks, wrists lower beside chin, palms turn to camera. ~1.77s other fingers loosen; 1.83s ten fingers spread fast, palms like two small fans before shoulders. Thumbs inside near hair, little fingers outside, natural gaps. Screen-left palm slightly higher, heels below chin, longest tips about mouth level. Hands slightly in front of face; right palm casts clear five-finger shadow on door. Body leans slightly toward camera with open palms, knees dip more, eyes rounder than face-touch. Head keeps small right tilt, mouth holds short surprised O. Palms bounce lightly at shoulders, fingers stay spread until both hands start inward.
+
+2.100–2.600s | F063–F077 | fists under chin
+Palms turn inward; fingertips curl first, four fingers fold, thumbs rest outside. Hands form loose fists over very short distance, elbows draw toward chest. ~2.13s screen-left eye begins squint; 2.17s lips close; 2.20s both fists side by side under chin. Backs of fists to camera, knuckles up, inner sides touch, thin center gap. Chin rests lightly on index-side knuckles; sleeves make narrow support. Hold left eye closed, right eye on lens, lower lip slightly forward, cheeks lightly puffed. Head more upright than previous beat, chin tucked, shoulders squeeze in. White ribbons fall nearly vertically outside face onto black sleeves. ~2.33–2.50s small fist lift then relax; mouth corners hint smile. Deliberately playfully aggrieved.
+
+2.600–3.000s | F078–F089 | fists split, one hand to hip
+Fists leave chin together, drop half-palm; ~2.67s left eye opens, smile returns. Hands separate. Screen-left fist passes tie to waist, then presses left waist side; elbow opens outward, sleeve bulges large curve left. Right fist drops only to chest then folds up-right, thumb extends left, other fingers grouped and curled down, palm forming arc open toward face. ~2.90s left hand on hip, right arc approaches cheek from ear side. Knees together; waist lifts slightly from forward lean; tie centers. Left white ribbon lifted by flared elbow, crosses sleeve diagonally. Left hand remains at same waist side; only occasional knuckles visible under hair ends.
+
+3.000–3.300s | F090–F098 | first half-heart at right cheek
+Right thumb lies horizontally beside right mouth corner; index and adjacent fingers curve into upper half-circle, tips near below outer right eye. Heel of palm stays outside face; thumb and curved tips separated, showing small patch of pink cheek. Hand + face outline form half-heart. Right elbow bent at side below shoulder, wrist angled up-left. Left hand settled on hip; black sleeves one low one high. ~3.03s right eye beside gesture closes, left eye bright with smiling outer corner, lips curved. Crown tilts slightly right, face meets fingers. At 3.17s thumb starts leaving mouth corner, back of hand turns outward, revealing blonde hair and white ribbon between hand/face. Right eye stays closed a few more frames, reopens as hand starts up.
+
+3.300–3.667s | F099–F109 | wrist turn, first horizontal V
+Right elbow lifts up-right; hand leaves cheek, loops slightly outward past temple then back to forehead corner. Thumb tucks; index/middle spread apart, ring/little loosely curled below palm. Back of hand forward, wrist lower, two extended tips point left in horizontal V. ~3.50s upper finger near golden hair part, lower finger above right brow, framing a small bang tuft. Palm stays right of head, right elbow near frame edge. She smiles and looks up at lens. A white ribbon section arcs in lifted sleeve then slips to chest. ~3.60s right eye gives very quick blink with slight finger press, reopens. Keep this brief expression.
+
+3.667–4.133s | F110–F123 | mouth opens, half-heart lowers from forehead to cheek
+Right fingertips retreat right; index/middle close and bend, thumb opens downward, reforming half-heart outside hair. As fingers close, lips open from smile, showing slight teeth, face turns slightly toward right hand, eyes still on lens. ~3.80s shape clearest in front of pink notice, door color visible inside arc. Elbow drops; wrist curves down-left, moving gap from door to hair to face. ~4.00s thumb returns beside mouth corner, four-finger arc stops outside right eye. Both eyes open, mouth still slightly open; right hand/face stay close to ~4.10s. Left elbow keeps outward brace, left hand hidden behind waist hair; torso only dips with beat.
+
+4.133–4.667s | F124–F139 | horizontal fingers again, smile to pout
+Right hand springs slightly off cheek; thumb tucks, index/middle straighten and separate as wrist flips out. First hand leaves face, then right elbow lifts, finally wrist folds inward, two tips point horizontally back to forehead. ~4.33s tips outside hairline; 4.47s near upper bangs. Upper finger near crown, lower near right brow; wrist/elbow remain right side. Black cuff falls behind wrist, exposing forearm. Expression changes during lift. Lip gap narrows; ~4.33s lips close, then lip center pouts forward, cheeks rounder. Eyelids both lower slightly, then right eye closes tight, left reopens. By 4.60s right eye winked, left looks at viewer. Two fingers press slightly down, face stays, so eyes and horizontal hand shape both visible.
+
+4.667–5.100s | F140–F152 | eyes closed, half-heart third time to cheek
+Right hand lifts off bangs; extended fingers relax and curl back, other fingertips gather, thumb opens down-left. Elbow lowers, hand draws short arc on right, half-heart slides from outside temple to cheekbone. Face centers slightly, pout holds. Left eye also slowly closes; ~4.77–4.87s both eyes shut, lashes rest on lower lids, head dips slightly like a tiny beat nod. Near 4.97s thumb returns beside right mouth corner, curved tips near below outer eye. Eyes open to thin slits, gaze slightly down. Right hand lightly touches cheek then will spring away; fingertips/thumb keep spacing. White ribbons fall vertically outside curls as arm drops, only ends sway.
+
+5.100–5.500s | F153–F164 | keep half-heart, move up to temple
+Right hand keeps half-heart during turn. Send curved hand outward right about half-palm, elbow lifts, whole shape rises one eye-to-mouth height. ~5.23s thumb level with eye, upper tips outside forehead corner; pink paper visible inside arc. Wrist moves slightly left; ~5.37s arc touches right hairline, thumb hovers outside eye corner, tips curve along outer bangs. As hand lifts, eyelids lower briefly; ~5.27s eyes open back to lens. Lip center still slightly puffed; as hand nears, smile corners relax upward. Head tilts slightly toward right hand; golden hair briefly fills half-heart. Body bounces softly at knees, left elbow stays firm on hip.
+
+5.500–6.000s | F165–F179 | half-heart above hairline, switch to left-eye wink
+Right hand leaves hairline, lifts diagonally up-right. Curved fingers above, thumb horizontal below, gap larger than at cheek. ~5.70s shape passes right crown outline, upper tips below blue-frame sign. Elbow above shoulder level, right black sleeve opens, two black ties hang down. Then wrist lowers left; tips near golden hair right of crown, thumb near temple, as if curved hand lightly gathers hair corner. Closed-mouth sweet smile returns. Head tilts right, weight shifts slightly right, knees together, toes planted. ~5.87s left eye starts squint; 5.93s fully closed. Raised-hand side right eye stays on lens. Right hand pauses briefly at crown edge, then lifts overhead in higher arc.
+
+6.000–6.400s | F180–F191 | right arm overhead, first crown tap
+Right shoulder opens, right elbow rises along right frame edge, forearm swings from diagonal to above crown. Thumb returns beside palm; other tips align. Wrist bends down, back of hand arcs up, fingers hang down-left, whole shoulder-to-fingertip line forms outer curve of large half-heart. ~6.17s fingertips leave narrow gap above crown. ~6.27–6.33s tips first tap crown slightly right near part. Wrist above crown, elbow right; small door gap still visible between crown/forearm. Smiling face to lens, left eye closed, right eye bright, left hand still on hip. Raised arm lifts right skirt edge slightly; left sleeve stays at waist. Head leans only slightly toward fingers; tips touch surface of hair.
+
+6.400–6.800s | F192–F203 | rebound, tap again
+Keep right elbow high; wrist/forearm bounce tips off crown. ~6.53s highest point of shot, back of hand top ~7% frame height below top; blue sign lower edge clearly visible between bent tips and crown. Palm shifts slightly left over crown, tips still down. Next beat wrist and tips drop; ~6.67–6.73s second light tap nearer center crown. Clear lift/gap between taps. Left eye closed on first crown tap; starts opening before second. By 6.70s both eyes on lens, smile held, head slowly centers from tilt. Raised sleeve bunches at elbow; thin ties swing slightly outward as wrist changes direction.
+
+6.800–7.300s | F204–F218 | big arc back to right cheek, small squint
+Right wrist flips outward from crown, tips leave hair first, then thumb separates from four fingers, reforming left-facing half-heart. Elbow lowers down-right; hand retreats from above crown to upper-right corner. ~6.90s shape fully hovers beside crown; 7.00s passes forehead corner; 7.10s lowers outside eye corner. Head gently centers; hips return from slight right offset over feet; shoulders drop. ~7.17–7.27s thumb again lies beside right mouth corner, curved tips above cheekbone. Smile raises cheeks, right eye narrows slightly but gaze visible. Keep squint small. Left black sleeve/elbow braces left; black waist ties swing left.
+
+7.300–7.800s | F219–F233 | third horizontal V
+Pull half-heart outward from right cheek; ~7.37s fingertips open, wrist flips, right elbow lifts sleeve outward. Index/middle spread again, other three curl; ~7.50s horizontal V forms. Two tips hover right of hair, then move slightly left. ~7.60s upper tip near crown, lower against bangs above right brow; forearm enters from right edge, wrist slightly bent. Face tilts right toward fingers, eyes smile-curved. Hold to 7.73s, eyes naturally open, mouth corners up, left hand stays on hip under hair. Legs only slight flex; black tie centered. Right white ribbon shows bright edge outside golden hair; hand passes in front.
+
+7.800–8.167s | F234–F244 | last half-heart at mouth corner
+Wrist rotates outward, two long fingers bend down, thumb opens. Right hand forms rounded arc again; ~7.90s outside forehead corner, pink paper visible through arc. Elbow drops under shoulder, hand moves down-left toward cheek. She centers head, looks straight at phone, smile briefly shallower. ~8.03s thumb touches beside mouth corner; 8.10s bent index tip near outer eye, small cheek patch visible inside arc. Half-heart lasts only a few frames; lips part from smile, gaze stays past fingers to lens. Black cuff bunches loosely below hand; right white ribbon hangs behind wrist. Then finger shape changes to bring cheek gesture toward viewer.
+
+8.167–8.500s | F245–F254 | fingertip heart outside face
+Right hand retreats from mouth corner to outside right ear, thumb leaves face, palm gap rapidly closes. Middle/ring/little curl into palm; index and thumb lightly cross near front knuckle, each tip showing short segment. ~8.30s fingers just set; 8.33s small one-hand finger heart recognizable outside right eye against pink-orange notice. Right forearm near vertical, wrist high, elbow drawn toward front. Eyes open, mouth briefly small O, head leans slightly forward with right shoulder. By 8.43s tiny heart clearly holds beside face. Then shoulders relax, elbow pushes forward, wrist carries crossed fingers away.
+
+8.500–8.700s | F255–F260 | send heart to lens, left-eye wink end
+Right hand thrusts quickly toward lens while sliding down-left in frame, passing eye then shoulder, ending at chest height on right half. With shorter distance fingers enlarge naturally; black ruffle cuff follows wrist. Crossed tiny heart stays; tips higher than back of hand; slight motion trail mid-thrust. Mouth closes, lips slightly pout; left eye narrows from 8.53s, closes ~8.63s. Right eye stays on lens. Last frame: crown slightly right, chin left, left hand still on hip. Crossed point ~70% width, 55% height; whole hand lower-right of face, nearest camera, face fully visible. Frame 260 ends after showing final forward tendency; hand does not retract, eye does not reopen, cut.
+
+CONTINUITY &amp; EXCLUSIONS
+Ensure one person, one door, one camera throughout. Door stays closed, notices/blue sign fixed, light color stable. Facial features, hairline, white ribbon length, black tie, skirt layers consistent. Both hands have five fingers, plausible joints, clear shadows, hair never passes through palms. Do not add steps, turns, jumps, two-hand overhead heart, or closing wave. No left-right mirroring, shot changes, auto zoom/tracking, slow motion, freeze, reverse loop. No text overlays, heart stickers, sparkles, borders, platform UI, watermarks.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/underground-garage-preppy-hiphop-dance"><img src="./assets/thumbs/underground-garage-preppy-hiphop-dance.jpg" alt="Underground Garage Preppy Girl Hip-Hop Dance" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/underground-garage-preppy-hiphop-dance">Underground Garage Preppy Girl Hip-Hop Dance</a></strong><br/>
       <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/ke_yi85889/status/2132320366249087090">x.com</a></sub><br/><sub>#Dance #Handheld #Night</sub><br/>
@@ -1312,6 +1414,8 @@ No music, sound effects, dialogue, speaking mouth movements, subtitles, or water
         <pre>A 24-year-old Chinese woman, short hair with blunt bangs, big eyes, playful look, light makeup, wearing a white shirt and dark blue pleated skirt in a preppy adult college style. Setting: underground parking garage at night, direct overhead lighting, yellow parking lines on the floor. Full-body medium shot, dancing hip-hop, starts moving immediately at 0s, 1x real-time speed throughout. Casual smartphone handheld footage: low quality, soft skin smoothing, matte non-oily skin, slight noise. Negative: influencer face, plastic skin, slow motion, distorted limbs.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance"><img src="./assets/thumbs/blonde-updo-sequin-dress-kpop-dance.jpg" alt="Blonde Updo Sequin Dress K-Pop High-Energy Dance" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance">Blonde Updo Sequin Dress K-Pop High-Energy Dance</a></strong><br/>
@@ -1344,6 +1448,8 @@ No repetitive waving, repeated shrugs, looping arm circles, looping body waves, 
 No music, sound effects, dialogue, lip-syncing, subtitles, or watermarks.</pre>
       </details>
     </td>
+    <td width="33.3%" valign="top"></td>
+    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 
@@ -2032,6 +2138,14 @@ Maintain continuity and stability in the character's identity, facial features, 
     <td width="33.3%" valign="top"></td>
   </tr>
 </table>
+
+---
+
+## 📄 License & Attribution
+
+- Repository code, structure, and **original prompts created by Muse AI Generator** (entries in `data/prompts.json` with an empty `sourceUrl`) are released under the [MIT License](./LICENSE).
+- Entries attributed to third-party creators (entries with a non-empty `sourceUrl`) are curated for community reference only and remain the property of their respective creators. Please contact the original creator directly for commercial licensing.
+- For commercial inquiries, media permissions, or attribution requests, please reach out to `support@museaigen.com`.
 
 ---
 
