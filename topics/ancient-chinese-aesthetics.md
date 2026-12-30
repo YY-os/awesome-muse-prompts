@@ -8,7 +8,7 @@
 
 Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.
 
-**2** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**4** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -16,6 +16,76 @@ Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics 
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/blue-sword-shadow-heroine-birth"><img src="../assets/thumbs/blue-sword-shadow-heroine-birth.jpg" alt="Blue Sword Shadow: Birth of a Heroine" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/blue-sword-shadow-heroine-birth">Blue Sword Shadow: Birth of a Heroine</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/woshiyiziyu/status/2137885688830009525">x.com</a></sub><br/><sub>#Oriental Aesthetics #Cinematic #Creative Style</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/blue-sword-shadow-heroine-birth"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Blue Sword Shadow · Birth of the Heroine
+
+Video specs: 15s, 9:16 vertical, 4K, live-action cinematic, ultra-fast paint construction art, dynamic cinematography, extreme detail.
+
+1. Reference lock
+Character: use Reference Image 1 as the sole character appearance reference. Strictly preserve the heroine's face shape, features, blue eyes, long black hair, hairstyle, blue gem hair ornament, body proportions, blue-purple gradient gauze dress, black-silver light metal armor, black thigh-high boots. Do not change costume design or colors.
+Weapon: use sword #1 in Reference Image 2 as the sole weapon. Precisely reproduce the silver blade, blue decorative patterns, black-silver hilt, blue gem, intricate silver guard, and the single blue tassel at the pommel. No extra swords; do not alter the sword design.
+
+2. 15-second timeline
+00.00–02.00 | Feet condense, heroine emerges
+Pure empty 3D space, no ground, canvas, or pre-existing figure outline. Camera starts extreme close-up; dense blue-purple, silver-white, and black paint rapidly converges upward from below frame. First forms the black thigh-high boots, then rises along ankles and calves; black-silver armor and metal details appear simultaneously. Paint wraps, stacks, compresses, transforming into real leather, metal, and fabric. Feet subtly adjust stance; the figure feels alive.
+
+02.00–04.00 | Legs and skirt rapid formation
+Camera pushes rapidly upward, close to the forming body. Paint grows continuously along knees, thighs, and waist. Blue-purple gauze spreads from waist to both sides; layered skirt builds through flowing brushstrokes; black-silver waist armor, metal details, and blue gems form in sequence. Body begins a natural turn, weight shifts leg to leg; skirt sways realistically.
+
+04.00–06.00 | Torso, arms, sword born
+Camera orbits upward fast. Paint builds abdomen, chest, shoulders, and arms upward from waist; black-silver pauldrons and fine costume details quickly form. As the right hand forms, silver-blue paint gathers in the palm, extends outward, and rapidly constructs sword #1 from Reference Image 2. Hilt, blue gem, silver guard, and slender blade form in sequence; the single blue tassel hangs naturally from the pommel. Right hand naturally grips the hilt; wrist begins a slight turn.
+
+06.00–08.00 | Neck, head, face form
+Camera rises fast from shoulders to head. Fine blue-white paint builds neck, jawline, facial contours, nose bridge, lips, and eyes layer by layer. Finally accurately restores the heroine's face from Reference Image 1; cool blue eyes gradually appear. Long black hair grows rapidly outward from the crown; blue gem hair ornament and dangling earrings form simultaneously. Hair flies naturally as the body turns.
+
+08.00–10.00 | Construction complete, first sword dance
+All remaining paint quickly solidifies into real materials. Heroine fully formed. Holding the sword in her right hand, she flips her wrist fast; the long sword carves a graceful, sharp arc outward from her side. Blue tassel trails backward by inertia. She turns her waist simultaneously; skirt and long hair fly with motion. Camera sweeps rapidly from hilt along blade in a close dynamic tracking shot.
+
+10.00–12.50 | High-speed spin, fierce sword moves
+Heroine steps forward, spins half a turn quickly. Right hand executes a clean horizontal slash, then flows into an upward lift; continuous, fast, powerful. Camera rapidly orbits the sword trajectory, briefly cuts to a low-angle upward shot to emphasize her heroic posture. Long hair, gauze skirt, and pommel tassel show real motion inertia. No magic beams, no exaggerated energy explosions; focus on realistic sword technique and cinematic impact.
+
+12.50–15.00 | Final pose, cinematic reveal
+Heroine turns smoothly, right hand points the sword diagonally forward, left hand opens naturally. She takes half a step forward, blade steadies, completing a commanding yet elegant finishing pose. Camera pulls back fast and lowers slightly, showing full figure, costume, and sword. She lifts her gaze slightly, blue eyes directly into camera, expression cool, confident, heroic. In the final instant, all residual paint vanishes, leaving only the fully real heroine and refined long sword. Ends on her cool sword-holding pose.
+
+3. Cinematography &amp; visual requirements
+9:16 vertical framing throughout; heroine always the visual center. Construction phase: high-speed vertical push-in, macro passes, rapid orbit, continuous rise. Action phase: close tracking, blade close-ups, low-angle upward shots, rapid orbit. Camera movement must have clear direction and spatial continuity. Paint exists only in areas being constructed; completed parts immediately become real materials. Palette: blue-purple, silver-white, black; bright, clear, refined. Face, costume, hair ornament, and weapon remain highly consistent throughout.
+
+4. Prohibitions
+No anime face, game CG, plastic skin, cartoonization. No sudden full-body appearance, floating or disconnected body parts. No costume redesign, no color changes. No weapon deformation, bent blade, altered hilt, duplicate swords, or multiple tassels. No extra limbs, deformed fingers, clipping through sword grip. No slow motion, static posing, meaningless cuts.
+
+Core goal: within 15s, complete the full visual process from paint construction to real heroine birth, high-speed sword dance, and final heroic reveal.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/paper-cut-shadow-puppet-live-action-dance-mv"><img src="../assets/thumbs/paper-cut-shadow-puppet-live-action-dance-mv.jpg" alt="Paper-Cut Shadow Puppet to Live-Action Beat Dance MV" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/paper-cut-shadow-puppet-live-action-dance-mv">Paper-Cut Shadow Puppet to Live-Action Beat Dance MV</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Nidefq_/status/2138077222791749946">x.com</a></sub><br/><sub>#Oriental Aesthetics #Cinematic #Creative Style</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/paper-cut-shadow-puppet-live-action-dance-mv"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>15s, 9:16 vertical, photorealistic cinematic MV, paper-cut shadow puppet transforming into a live human. Use the attached image as the sole character reference: same face, 25 years old, long black hair, white fox ears; gold hair crown and buyao hairpin, red floral mark between the brows, red-and-gold peony-embroidered ancient-style long dress, wide black waist sash with gold ornaments. Never show the reference sheet or any extra text.
+
+A graphic space built from black, white, red, and gold: solid-color backgrounds, paper-cut patterns, flame halftones, print texture, silhouettes, negative-film inversion, switching on beat.
+
+0–3s: centered on a black background, a glowing white shadow-puppet screen; she appears as a red paper-cut shadow puppet on the screen, flat openwork patterns, gold rivets at the joints, faint control-rod shadows behind, arms and head moving mechanically to 150 BPM, fisheye close-up pushing in.
+
+3–5s: on the accent, the puppet screen tears down the middle, red paper-cut shards fly; she reaches a real hand through the tear, grips the screen edge, her face shifts from flat paper-cut to a human face, leaning close to the lens and winking.
+
+5–12s: fully human, she dances a beat-synced MV routine in the black-red-gold graphic space: fast hand gestures, sharp turns, wide sleeves whipping, skirt flying, finger pointing at camera, head tilt with a slight smile; alternating fisheye close-ups, Dutch angles, snap zooms, and fast whip pans; paper-cut shards and red petals swirl on beat; on accents, 2–4 frame flash cuts of pupils, the floral brow mark, buyao tassels, fingertips.
+
+12–15s: she steps back, her body flattens back into a red paper-cut shadow puppet, freezes on the white screen, control-rod shadows retract; final accent cuts to black, echoing the opening for a seamless loop.
+
+Music: 150 BPM experimental electronic, hyperpop, industrial bass, breakbeat, Chinese plucked strings and shadow-puppet gong/drum samples. Instrumental only, no dialogue or subtitles. Keep the same face and outfit in every shot, no morphing.
+
+Live-action sections: ancient-style portrait photography quality, real skin, hair strands, silk embroidery, and metal textures; no CG, game, or anime look. Puppet sections: authentic red paper-cut texture, sharp openwork edges. Strictly no clipping: maintain real spatial depth and occlusion order among hands, arms, long hair, wide sleeves, skirt hem, buyao tassels, and paper shards; during the screen tear, hand and screen edge must have clear layering, no blending or misalignment.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/china-in-a-drop-of-ink"><img src="../assets/thumbs/china-in-a-drop-of-ink.jpg" alt="China in a Drop of Ink" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/china-in-a-drop-of-ink">China in a Drop of Ink</a></strong><br/>
@@ -26,6 +96,8 @@ Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics 
         <pre>Chinese-style short film &quot;China in a Drop of Ink&quot;: a drop of ink falls onto rice paper and blooms into a thousand miles of rivers and mountains. A full moon turns into a blue-and-white porcelain plate; koi fish in the plate swim across silk and embroidery, pass through scenes of everyday life, and finally transform into a golden dragon soaring into the sky. Ink-wash transitions link every shot, fully expressing Eastern aesthetics.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman"><img src="../assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="Nine-Tailed White Fox Bows to Red-Clad Swordswoman" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman">Nine-Tailed White Fox Bows to Red-Clad Swordswoman</a></strong><br/>
@@ -74,6 +146,7 @@ Negative Prompt: No four eyes, duplicate eyes, double-face dissolve, eye afterim
 Pacing: 1s: viewers sense a presence deep in the peaks. 3s: a massive forepaw breaks the cloud sea. 6s: the beast's impossible scale sinks in. 9s: the deity's face fills the entire sky—while the tiny red-clad woman, cloak and hair whipping in the wind, never takes a step back.</pre>
       </details>
     </td>
+    <td width="33.3%" valign="top"></td>
     <td width="33.3%" valign="top"></td>
   </tr>
 </table>
