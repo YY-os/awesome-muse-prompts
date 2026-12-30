@@ -1,7 +1,7 @@
 {
   "siteUrl": "https://www.museaigen.com",
   "repoUrl": "https://github.com/museaigen/awesome-muse-prompts",
-  "generatedAt": "2026-12-30T09:15:57.429Z",
+  "generatedAt": "2026-12-30T09:18:57.495Z",
   "counts": {
     "topics": 9,
     "prompts": 151,
@@ -70,7 +70,7 @@
       "descriptionZh": "精选丝滑一镜到底、瞬间变装与空间穿越转场提示词，适合制作高完播率的创意短视频与潮流卡点内容。",
       "coverUrl": "https://img.museaigen.com/datasite/covers/388085c1-c555-499e-9d94-c414c43286bf.webp",
       "localCover": "assets/topics/transitions-outfit-change.jpg",
-      "count": 8,
+      "count": 9,
       "urlEn": "https://www.museaigen.com/gallery/topics/transitions-outfit-change",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change"
     },
@@ -120,9 +120,9 @@
       "titleZh": "古风与东方美学",
       "descriptionEn": "Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.",
       "descriptionZh": "精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。",
-      "coverUrl": "https://img.museaigen.com/datasite/covers/5b8d395a-04d9-4141-92e7-84505d43c0e5.webp",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/f0f35e2f-cd1e-4ea3-9d83-d391ff1e7030.webp",
       "localCover": "assets/topics/ancient-chinese-aesthetics.jpg",
-      "count": 4,
+      "count": 3,
       "urlEn": "https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics"
     }
@@ -386,7 +386,7 @@
     },
     {
       "slug": "blue-sword-shadow-heroine-birth",
-      "topicSlug": "ancient-chinese-aesthetics",
+      "topicSlug": "transitions-outfit-change",
       "kind": "video",
       "modelId": "muse-video",
       "modelName": "Muse Video",
@@ -414,7 +414,7 @@
       "sourceUrl": "https://x.com/woshiyiziyu/status/2137885688830009525",
       "urlEn": "https://www.museaigen.com/gallery/blue-sword-shadow-heroine-birth",
       "urlZh": "https://www.museaigen.com/zh/gallery/blue-sword-shadow-heroine-birth",
-      "updatedAt": "2026-12-30T09:14:38.666Z"
+      "updatedAt": "2026-12-30T09:18:10.856Z"
     },
     {
       "slug": "late-wife-memoir-tomato-eggs",

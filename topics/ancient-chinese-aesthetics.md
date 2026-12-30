@@ -8,7 +8,7 @@
 
 Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.
 
-**4** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**3** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -16,52 +16,6 @@ Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics 
 
 <table>
   <tr>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/blue-sword-shadow-heroine-birth"><img src="../assets/thumbs/blue-sword-shadow-heroine-birth.jpg" alt="Blue Sword Shadow: Birth of a Heroine" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/blue-sword-shadow-heroine-birth">Blue Sword Shadow: Birth of a Heroine</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/woshiyiziyu/status/2137885688830009525">x.com</a></sub><br/><sub>#Oriental Aesthetics #Cinematic #Creative Style</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/blue-sword-shadow-heroine-birth"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>Blue Sword Shadow · Birth of the Heroine
-
-Video specs: 15s, 9:16 vertical, 4K, live-action cinematic, ultra-fast paint construction art, dynamic cinematography, extreme detail.
-
-1. Reference lock
-Character: use Reference Image 1 as the sole character appearance reference. Strictly preserve the heroine's face shape, features, blue eyes, long black hair, hairstyle, blue gem hair ornament, body proportions, blue-purple gradient gauze dress, black-silver light metal armor, black thigh-high boots. Do not change costume design or colors.
-Weapon: use sword #1 in Reference Image 2 as the sole weapon. Precisely reproduce the silver blade, blue decorative patterns, black-silver hilt, blue gem, intricate silver guard, and the single blue tassel at the pommel. No extra swords; do not alter the sword design.
-
-2. 15-second timeline
-00.00–02.00 | Feet condense, heroine emerges
-Pure empty 3D space, no ground, canvas, or pre-existing figure outline. Camera starts extreme close-up; dense blue-purple, silver-white, and black paint rapidly converges upward from below frame. First forms the black thigh-high boots, then rises along ankles and calves; black-silver armor and metal details appear simultaneously. Paint wraps, stacks, compresses, transforming into real leather, metal, and fabric. Feet subtly adjust stance; the figure feels alive.
-
-02.00–04.00 | Legs and skirt rapid formation
-Camera pushes rapidly upward, close to the forming body. Paint grows continuously along knees, thighs, and waist. Blue-purple gauze spreads from waist to both sides; layered skirt builds through flowing brushstrokes; black-silver waist armor, metal details, and blue gems form in sequence. Body begins a natural turn, weight shifts leg to leg; skirt sways realistically.
-
-04.00–06.00 | Torso, arms, sword born
-Camera orbits upward fast. Paint builds abdomen, chest, shoulders, and arms upward from waist; black-silver pauldrons and fine costume details quickly form. As the right hand forms, silver-blue paint gathers in the palm, extends outward, and rapidly constructs sword #1 from Reference Image 2. Hilt, blue gem, silver guard, and slender blade form in sequence; the single blue tassel hangs naturally from the pommel. Right hand naturally grips the hilt; wrist begins a slight turn.
-
-06.00–08.00 | Neck, head, face form
-Camera rises fast from shoulders to head. Fine blue-white paint builds neck, jawline, facial contours, nose bridge, lips, and eyes layer by layer. Finally accurately restores the heroine's face from Reference Image 1; cool blue eyes gradually appear. Long black hair grows rapidly outward from the crown; blue gem hair ornament and dangling earrings form simultaneously. Hair flies naturally as the body turns.
-
-08.00–10.00 | Construction complete, first sword dance
-All remaining paint quickly solidifies into real materials. Heroine fully formed. Holding the sword in her right hand, she flips her wrist fast; the long sword carves a graceful, sharp arc outward from her side. Blue tassel trails backward by inertia. She turns her waist simultaneously; skirt and long hair fly with motion. Camera sweeps rapidly from hilt along blade in a close dynamic tracking shot.
-
-10.00–12.50 | High-speed spin, fierce sword moves
-Heroine steps forward, spins half a turn quickly. Right hand executes a clean horizontal slash, then flows into an upward lift; continuous, fast, powerful. Camera rapidly orbits the sword trajectory, briefly cuts to a low-angle upward shot to emphasize her heroic posture. Long hair, gauze skirt, and pommel tassel show real motion inertia. No magic beams, no exaggerated energy explosions; focus on realistic sword technique and cinematic impact.
-
-12.50–15.00 | Final pose, cinematic reveal
-Heroine turns smoothly, right hand points the sword diagonally forward, left hand opens naturally. She takes half a step forward, blade steadies, completing a commanding yet elegant finishing pose. Camera pulls back fast and lowers slightly, showing full figure, costume, and sword. She lifts her gaze slightly, blue eyes directly into camera, expression cool, confident, heroic. In the final instant, all residual paint vanishes, leaving only the fully real heroine and refined long sword. Ends on her cool sword-holding pose.
-
-3. Cinematography &amp; visual requirements
-9:16 vertical framing throughout; heroine always the visual center. Construction phase: high-speed vertical push-in, macro passes, rapid orbit, continuous rise. Action phase: close tracking, blade close-ups, low-angle upward shots, rapid orbit. Camera movement must have clear direction and spatial continuity. Paint exists only in areas being constructed; completed parts immediately become real materials. Palette: blue-purple, silver-white, black; bright, clear, refined. Face, costume, hair ornament, and weapon remain highly consistent throughout.
-
-4. Prohibitions
-No anime face, game CG, plastic skin, cartoonization. No sudden full-body appearance, floating or disconnected body parts. No costume redesign, no color changes. No weapon deformation, bent blade, altered hilt, duplicate swords, or multiple tassels. No extra limbs, deformed fingers, clipping through sword grip. No slow motion, static posing, meaningless cuts.
-
-Core goal: within 15s, complete the full visual process from paint construction to real heroine birth, high-speed sword dance, and final heroic reveal.</pre>
-      </details>
-    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/paper-cut-shadow-puppet-live-action-dance-mv"><img src="../assets/thumbs/paper-cut-shadow-puppet-live-action-dance-mv.jpg" alt="Paper-Cut Shadow Puppet to Live-Action Beat Dance MV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/paper-cut-shadow-puppet-live-action-dance-mv">Paper-Cut Shadow Puppet to Live-Action Beat Dance MV</a></strong><br/>
@@ -96,8 +50,6 @@ Live-action sections: ancient-style portrait photography quality, real skin, hai
         <pre>Chinese-style short film &quot;China in a Drop of Ink&quot;: a drop of ink falls onto rice paper and blooms into a thousand miles of rivers and mountains. A full moon turns into a blue-and-white porcelain plate; koi fish in the plate swim across silk and embroidery, pass through scenes of everyday life, and finally transform into a golden dragon soaring into the sky. Ink-wash transitions link every shot, fully expressing Eastern aesthetics.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman"><img src="../assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="Nine-Tailed White Fox Bows to Red-Clad Swordswoman" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman">Nine-Tailed White Fox Bows to Red-Clad Swordswoman</a></strong><br/>
@@ -146,7 +98,5 @@ Negative Prompt: No four eyes, duplicate eyes, double-face dissolve, eye afterim
 Pacing: 1s: viewers sense a presence deep in the peaks. 3s: a massive forepaw breaks the cloud sea. 6s: the beast's impossible scale sinks in. 9s: the deity's face fills the entire sky—while the tiny red-clad woman, cloak and hair whipping in the wind, never takes a step back.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

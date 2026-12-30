@@ -71,7 +71,7 @@
       <a href="./topics/80s-90s-retro-video.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/80s-90s-retro-video">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change"><img src="assets/topics/transitions-outfit-change.jpg" alt="转场与变装特效" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change">转场与变装特效</a></strong> &nbsp;<code>8 条提示词</code><br/>
+      <a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change"><img src="assets/topics/transitions-outfit-change.jpg" alt="转场与变装特效" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change">转场与变装特效</a></strong> &nbsp;<code>9 条提示词</code><br/>
       <sub>精选丝滑一镜到底、瞬间变装与空间穿越转场提示词，适合制作高完播率的创意短视频与潮流卡点内容。</sub><br/><br/>
       <a href="./topics/transitions-outfit-change.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change">🌐 官网在线看 →</a>
     </td>
@@ -93,7 +93,7 @@
       <a href="./topics/documentary-landscapes.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/documentary-landscapes">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics"><img src="assets/topics/ancient-chinese-aesthetics.jpg" alt="古风与东方美学" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics">古风与东方美学</a></strong> &nbsp;<code>4 条提示词</code><br/>
+      <a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics"><img src="assets/topics/ancient-chinese-aesthetics.jpg" alt="古风与东方美学" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics">古风与东方美学</a></strong> &nbsp;<code>3 条提示词</code><br/>
       <sub>精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。</sub><br/><br/>
       <a href="./topics/ancient-chinese-aesthetics.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics">🌐 官网在线看 →</a>
     </td>
@@ -869,7 +869,7 @@ Negative（全片禁止）
 
 ---
 
-## 🎬 转场与变装特效（8）
+## 🎬 转场与变装特效（9）
 
 > 精选丝滑一镜到底、瞬间变装与空间穿越转场提示词，适合制作高完播率的创意短视频与潮流卡点内容。
 
@@ -960,6 +960,138 @@ Negative（全片禁止）
     </td>
   </tr>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/blue-sword-shadow-heroine-birth"><img src="./assets/thumbs/blue-sword-shadow-heroine-birth.jpg" alt="蓝色剑影·女侠诞生" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/blue-sword-shadow-heroine-birth">蓝色剑影·女侠诞生</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/woshiyiziyu/status/2137885688830009525">x.com</a></sub><br/><sub>#东方美学 #电影感 #创意风格</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/blue-sword-shadow-heroine-birth"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>《蓝色剑影 · 女侠诞生》
+
+视频规格： 15秒，9:16竖屏，4K，真人实拍电影级，超高速颜料构建艺术，动态电影摄影，极致细节。
+
+一、参考图锁定
+
+人物参考： 使用参考图1作为唯一人物外观参考。严格保持女侠的脸型、五官、蓝色眼睛、黑色长发、发型、蓝色宝石发饰、身材比例，以及蓝紫色渐层纱裙、黑银色金属轻甲、黑色高筒战靴。不得改变服装设计和颜色。
+
+武器参考： 使用参考图2中的1#长剑作为唯一武器。精确还原银色剑身、蓝色装饰纹路、黑银色剑柄、蓝色宝石、精致银色剑格，以及剑柄末端唯一一条蓝色流苏。禁止增加其他剑或改变剑的造型。
+
+二、15秒精确时间轴
+
+00.00—02.00秒｜双足凝聚，女侠初生
+
+纯净空旷的三维空间中，没有地面、画布和任何预先存在的人物轮廓。
+
+镜头从极近距离开始，大量蓝紫色、银白色和黑色浓稠颜料从画面下方向上迅速汇聚。
+
+首先形成女侠的黑色高筒战靴，随后沿脚踝、小腿向上延伸，黑银色护甲和金属装饰同步出现。
+
+颜料不断包裹、堆叠、压缩，逐渐转化成真实的皮革、金属和织物材质。
+
+女侠的双脚开始轻微调整站姿，人物已经具有生命感。
+
+02.00—04.00秒｜腿部与裙摆快速成形
+
+镜头快速向上推进，紧贴正在形成的身体。
+
+颜料沿着膝盖、大腿、腰部连续向上生长。
+
+蓝紫色轻纱从腰部向两侧迅速展开，多层裙摆通过流动的笔触逐渐构建，黑银色腰甲、金属装饰和蓝色宝石依次成形。
+
+女侠的身体开始自然转动，重心从一条腿转移到另一条腿，裙摆已经随着动作产生真实的摆动。
+
+04.00—06.00秒｜躯干与手臂形成，长剑诞生
+
+镜头快速环绕上升。
+
+颜料从腰部向上构建腹部、胸部、肩膀和双臂，黑银色护肩与精致服装细节迅速成形。
+
+当右手逐渐形成时，银蓝色颜料立即在掌心汇聚，向外延伸，快速构建参考图2中1#长剑。
+
+剑柄、蓝色宝石、银色剑格、修长剑身依次形成，唯一一条蓝色流苏从剑柄末端自然垂下。
+
+女侠的右手自然握住剑柄，手腕开始轻微转动。
+
+06.00—08.00秒｜颈部、头部与面容成形
+
+镜头沿着肩膀快速上升至头部。
+
+蓝白色细腻颜料逐层构建颈部、下颌、脸部轮廓、鼻梁、嘴唇和眼睛。
+
+最后精准还原参考图1中的女侠面容，清冷的蓝色眼眸逐渐显现。
+
+黑色长发从头顶向外迅速生长，蓝色宝石发饰和垂坠耳饰同步形成。
+
+头发随着身体的转动自然飞扬。
+
+08.00—10.00秒｜完成构建，首次舞剑
+
+所有剩余颜料迅速凝固并转化为真实材质。
+
+女侠已经完整成形。
+
+她右手持剑，手腕快速翻转，长剑从身体侧面向外划出一道优美而凌厉的弧线。
+
+蓝色流苏因惯性向后飘动。
+
+女侠同时转动腰身，裙摆和长发随动作飞扬。
+
+镜头从剑柄快速掠过剑身，进行一次贴近剑锋的动态跟拍。
+
+10.00—12.50秒｜高速旋身，凌厉剑势
+
+女侠向前踏出一步，身体迅速旋转半周。
+
+右手持剑完成一次干净利落的横向挥剑，随后顺势向上挑剑，动作连贯、迅速、有力量感。
+
+镜头跟随剑的轨迹快速环绕，短暂切入低角度仰拍，突出女侠的英姿。
+
+长发、纱裙和剑柄流苏充分表现真实的运动惯性。
+
+不出现魔法光束，不出现夸张能量爆炸，重点表现真实剑术动作与摄影冲击力。
+
+12.50—15.00秒｜最终定势，电影级亮相
+
+女侠顺势转身，右手持剑斜指前方，左手自然展开。
+
+她向前迈出半步，剑锋稳定停住，完成一个霸气而优雅的女侠收势动作。
+
+镜头快速拉远并略微降低机位，完整展示人物、服装和长剑。
+
+女侠微微抬眸，蓝色眼睛直视镜头，神情清冷、自信、英气逼人。
+
+最后一瞬间，所有残余颜料彻底消失，只留下完整的真人女侠和精致长剑。
+
+画面以女侠持剑的帅气姿势结束。
+
+三、摄影与视觉要求
+
+全程9:16竖屏构图，人物始终处于画面视觉中心。
+构建阶段采用高速垂直推进、微距掠过、快速环绕和连续上升镜头。
+动作阶段采用贴身跟拍、剑锋特写、低角度仰拍和快速环绕。
+镜头运动必须有明确方向和空间连续性。
+颜料只存在于正在构建的区域，已经完成的部分必须立即变成真实材质。
+蓝紫色、银白色、黑色为主要视觉配色，保持画面明亮、通透、精致。
+人物面容、服装、发饰和武器从头到尾保持高度一致。
+
+四、禁止事项
+
+禁止动漫脸、游戏CG、塑料皮肤、卡通化。
+
+禁止人物突然完整出现，禁止身体部位悬浮或断裂。
+
+禁止服装重新设计，禁止颜色改变。
+
+禁止武器变形、剑身弯曲、剑柄改变、重复生成剑或出现多条流苏。
+
+禁止多余肢体、手指畸形、握剑穿模。
+
+禁止慢动作、静态站桩、无意义镜头切换。
+
+核心目标：15秒内完成从颜料构建到真实女侠诞生，再到高速舞剑和最终英雄亮相的完整视觉过程。</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/doujie-jk-outfit-change-pick-one"><img src="./assets/thumbs/doujie-jk-outfit-change-pick-one.jpg" alt="豆姐JK换装二选一" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/doujie-jk-outfit-change-pick-one">豆姐JK换装二选一</a></strong><br/>
@@ -1056,50 +1188,10 @@ Negative（全片禁止）
 声音层：无中文歌词、无旁白，只有强劲电子鼓点节拍，在第 2.0 秒硬切处落一个重拍。不要字幕、水印、贴纸或文字，不要新增人物。</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/rooftop-acappella-snap-to-sunrise"><img src="./assets/thumbs/rooftop-acappella-snap-to-sunrise.jpg" alt="响指天亮天台清唱" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/zh/gallery/rooftop-acappella-snap-to-sunrise">响指天亮天台清唱</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/ProofOfVibe_HQ/status/2133717630758371764">x.com</a></sub><br/><sub>#人像 #创意风格 #手势互动</sub><br/>
-      <sub><a href="https://www.museaigen.com/zh/gallery/rooftop-acappella-snap-to-sunrise"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
-      <details>
-        <summary><sub>📋 展开提示词</sub></summary>
-        <pre>使用上传图片作为视频首帧和人物参考，生成一段真实自然、具有生活感的真人音乐短视频。
-
-女孩穿着白色短袖，披着自然的黑色长发，站在城市天台上，身后是深蓝色的夜空和零星亮着灯的高楼。
-
-【动作时间线】
-
-0–3 秒
-女孩微微歪着头，温柔地看向镜头，开始轻声唱歌。微风轻轻吹动发丝，表情自然，嘴型与歌声精准同步。
-
-3–6 秒
-女孩站在原地继续唱歌，身体随着旋律轻微摆动，镜头缓慢拉远，逐渐露出更多城市夜景。
-
-6–7 秒
-女孩微笑着抬起右手，在脸旁清晰地打一个响指。就在响指声响起的瞬间，整个背景从黑夜瞬间变成白天！夜空变成明亮的蓝天，晨光照亮整座城市。不要渐变，不要延时摄影，不要闪白。
-
-7–10 秒
-女孩自然放下手，继续唱完最后一句，阳光温柔地洒在发丝上，最后对着镜头露出甜美的微笑。
-
-【英文清唱歌词】
-
-The city's fast asleep
-Under midnight skies
-With just one little wish
-（响指，天亮）
-I make the sun rise
-
-【声音要求】
-清澈温柔的年轻女性嗓音，自然英文清唱，无伴奏。响指声清脆明确，天亮后加入轻微的清晨鸟鸣。
-
-【重要限制】
-全程一镜到底，保持人物五官、发型、服装和建筑物位置一致。人物始终站在原地，只有环境光线和昼夜发生变化。禁止换脸、发型变化、手指畸形、多余动作、字幕及水印。</pre>
-      </details>
-    </td>
   </tr>
 </table>
 
-👉 **[查看「转场与变装特效」全部 8 条提示词（还有 2 条）→](./topics/transitions-outfit-change.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change)**
+👉 **[查看「转场与变装特效」全部 9 条提示词（还有 3 条）→](./topics/transitions-outfit-change.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change)**
 
 ---
 
@@ -2155,144 +2247,12 @@ Image1 作为女主角的发型、服装和气质参考：
 
 ---
 
-## 🎬 古风与东方美学（4）
+## 🎬 古风与东方美学（3）
 
 > 精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。
 
 <table>
   <tr>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/blue-sword-shadow-heroine-birth"><img src="./assets/thumbs/blue-sword-shadow-heroine-birth.jpg" alt="蓝色剑影·女侠诞生" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/zh/gallery/blue-sword-shadow-heroine-birth">蓝色剑影·女侠诞生</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/woshiyiziyu/status/2137885688830009525">x.com</a></sub><br/><sub>#东方美学 #电影感 #创意风格</sub><br/>
-      <sub><a href="https://www.museaigen.com/zh/gallery/blue-sword-shadow-heroine-birth"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
-      <details>
-        <summary><sub>📋 展开提示词</sub></summary>
-        <pre>《蓝色剑影 · 女侠诞生》
-
-视频规格： 15秒，9:16竖屏，4K，真人实拍电影级，超高速颜料构建艺术，动态电影摄影，极致细节。
-
-一、参考图锁定
-
-人物参考： 使用参考图1作为唯一人物外观参考。严格保持女侠的脸型、五官、蓝色眼睛、黑色长发、发型、蓝色宝石发饰、身材比例，以及蓝紫色渐层纱裙、黑银色金属轻甲、黑色高筒战靴。不得改变服装设计和颜色。
-
-武器参考： 使用参考图2中的1#长剑作为唯一武器。精确还原银色剑身、蓝色装饰纹路、黑银色剑柄、蓝色宝石、精致银色剑格，以及剑柄末端唯一一条蓝色流苏。禁止增加其他剑或改变剑的造型。
-
-二、15秒精确时间轴
-
-00.00—02.00秒｜双足凝聚，女侠初生
-
-纯净空旷的三维空间中，没有地面、画布和任何预先存在的人物轮廓。
-
-镜头从极近距离开始，大量蓝紫色、银白色和黑色浓稠颜料从画面下方向上迅速汇聚。
-
-首先形成女侠的黑色高筒战靴，随后沿脚踝、小腿向上延伸，黑银色护甲和金属装饰同步出现。
-
-颜料不断包裹、堆叠、压缩，逐渐转化成真实的皮革、金属和织物材质。
-
-女侠的双脚开始轻微调整站姿，人物已经具有生命感。
-
-02.00—04.00秒｜腿部与裙摆快速成形
-
-镜头快速向上推进，紧贴正在形成的身体。
-
-颜料沿着膝盖、大腿、腰部连续向上生长。
-
-蓝紫色轻纱从腰部向两侧迅速展开，多层裙摆通过流动的笔触逐渐构建，黑银色腰甲、金属装饰和蓝色宝石依次成形。
-
-女侠的身体开始自然转动，重心从一条腿转移到另一条腿，裙摆已经随着动作产生真实的摆动。
-
-04.00—06.00秒｜躯干与手臂形成，长剑诞生
-
-镜头快速环绕上升。
-
-颜料从腰部向上构建腹部、胸部、肩膀和双臂，黑银色护肩与精致服装细节迅速成形。
-
-当右手逐渐形成时，银蓝色颜料立即在掌心汇聚，向外延伸，快速构建参考图2中1#长剑。
-
-剑柄、蓝色宝石、银色剑格、修长剑身依次形成，唯一一条蓝色流苏从剑柄末端自然垂下。
-
-女侠的右手自然握住剑柄，手腕开始轻微转动。
-
-06.00—08.00秒｜颈部、头部与面容成形
-
-镜头沿着肩膀快速上升至头部。
-
-蓝白色细腻颜料逐层构建颈部、下颌、脸部轮廓、鼻梁、嘴唇和眼睛。
-
-最后精准还原参考图1中的女侠面容，清冷的蓝色眼眸逐渐显现。
-
-黑色长发从头顶向外迅速生长，蓝色宝石发饰和垂坠耳饰同步形成。
-
-头发随着身体的转动自然飞扬。
-
-08.00—10.00秒｜完成构建，首次舞剑
-
-所有剩余颜料迅速凝固并转化为真实材质。
-
-女侠已经完整成形。
-
-她右手持剑，手腕快速翻转，长剑从身体侧面向外划出一道优美而凌厉的弧线。
-
-蓝色流苏因惯性向后飘动。
-
-女侠同时转动腰身，裙摆和长发随动作飞扬。
-
-镜头从剑柄快速掠过剑身，进行一次贴近剑锋的动态跟拍。
-
-10.00—12.50秒｜高速旋身，凌厉剑势
-
-女侠向前踏出一步，身体迅速旋转半周。
-
-右手持剑完成一次干净利落的横向挥剑，随后顺势向上挑剑，动作连贯、迅速、有力量感。
-
-镜头跟随剑的轨迹快速环绕，短暂切入低角度仰拍，突出女侠的英姿。
-
-长发、纱裙和剑柄流苏充分表现真实的运动惯性。
-
-不出现魔法光束，不出现夸张能量爆炸，重点表现真实剑术动作与摄影冲击力。
-
-12.50—15.00秒｜最终定势，电影级亮相
-
-女侠顺势转身，右手持剑斜指前方，左手自然展开。
-
-她向前迈出半步，剑锋稳定停住，完成一个霸气而优雅的女侠收势动作。
-
-镜头快速拉远并略微降低机位，完整展示人物、服装和长剑。
-
-女侠微微抬眸，蓝色眼睛直视镜头，神情清冷、自信、英气逼人。
-
-最后一瞬间，所有残余颜料彻底消失，只留下完整的真人女侠和精致长剑。
-
-画面以女侠持剑的帅气姿势结束。
-
-三、摄影与视觉要求
-
-全程9:16竖屏构图，人物始终处于画面视觉中心。
-构建阶段采用高速垂直推进、微距掠过、快速环绕和连续上升镜头。
-动作阶段采用贴身跟拍、剑锋特写、低角度仰拍和快速环绕。
-镜头运动必须有明确方向和空间连续性。
-颜料只存在于正在构建的区域，已经完成的部分必须立即变成真实材质。
-蓝紫色、银白色、黑色为主要视觉配色，保持画面明亮、通透、精致。
-人物面容、服装、发饰和武器从头到尾保持高度一致。
-
-四、禁止事项
-
-禁止动漫脸、游戏CG、塑料皮肤、卡通化。
-
-禁止人物突然完整出现，禁止身体部位悬浮或断裂。
-
-禁止服装重新设计，禁止颜色改变。
-
-禁止武器变形、剑身弯曲、剑柄改变、重复生成剑或出现多条流苏。
-
-禁止多余肢体、手指畸形、握剑穿模。
-
-禁止慢动作、静态站桩、无意义镜头切换。
-
-核心目标：15秒内完成从颜料构建到真实女侠诞生，再到高速舞剑和最终英雄亮相的完整视觉过程。</pre>
-      </details>
-    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/paper-cut-shadow-puppet-live-action-dance-mv"><img src="./assets/thumbs/paper-cut-shadow-puppet-live-action-dance-mv.jpg" alt="剪纸皮影转真人古风卡点舞MV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/paper-cut-shadow-puppet-live-action-dance-mv">剪纸皮影转真人古风卡点舞MV</a></strong><br/>
@@ -2327,8 +2287,6 @@ Image1 作为女主角的发型、服装和气质参考：
         <pre>国风短片《一滴墨里的中国》：一滴墨落在宣纸上，晕开千里江山。一轮明月化作青花瓷盘，盘中的锦鲤游过丝绸与刺绣，穿越人间烟火，最终化作金龙腾空。以水墨转场串联画面，尽显东方美学。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/nine-tailed-white-fox-red-clad-swordswoman"><img src="./assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="青丘九尾白狐俯首红衣女侠" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/nine-tailed-white-fox-red-clad-swordswoman">青丘九尾白狐俯首红衣女侠</a></strong><br/>
@@ -2422,8 +2380,6 @@ Image1 作为女主角的发型、服装和气质参考：
 而那个渺小的红衣女子，披风长发在风中飞扬，始终没有后退一步。</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 
