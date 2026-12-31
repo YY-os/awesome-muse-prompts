@@ -8,7 +8,7 @@
 
 Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.
 
-**8** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**9** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -40,6 +40,92 @@ Audio (if Muse supports audio generation): the girl's soft humming, the rustle o
 Mood: serene, cozy, leisurely, healing — like a stretch of summer time slowed down.
 
 Avoid: facial distortion, deformed fingers, twisted buffalo limbs, character clipping, stuttering motion, flickering frames, oversaturated colors, text and watermarks.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/late-wife-memoir-tomato-eggs"><img src="../assets/thumbs/late-wife-memoir-tomato-eggs.jpg" alt="Memoir of a Late Wife: Tomato and Egg" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/late-wife-memoir-tomato-eggs">Memoir of a Late Wife: Tomato and Egg</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/linleybuilds/status/2138124208114909321">x.com</a></sub><br/><sub>#Retro #Boyfriend POV #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/late-wife-memoir-tomato-eggs"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Theme: &quot;Memoir of a Late Wife · Tomato and Egg&quot;
+
+Aspect ratio: 16:9 landscape
+Duration: 28 seconds
+Frame rate: 24fps
+Style: retro nostalgic family drama short, private home-video footage, old compact digital camera texture, nighttime kitchen in an ordinary Chinese home.
+
+[References]
+
+Video1: reference for action order, camera placement, shooting distance, editing rhythm, and transitions. Do not copy any Douyin watermark, account ID, or end card.
+
+Image1: reference for the female lead's hairstyle, outfit, and demeanor: long black hair falling to one side, gray thin-strap top, pale floral apron, gentle and plain, eyes curving when she smiles. She is a fictional character; do not copy the reference person's exact facial features. Keep the same fictional woman, same outfit, and same apron throughout; no face or wardrobe changes.
+
+Regenerate lifelike moving footage.
+
+[Core Emotion]
+
+Years later, a husband revisits kitchen footage from an old camera.
+
+The camera is held by the husband just home from work: first-person POV throughout, he never appears onscreen.
+It is just an ordinary night: she ties on her apron, takes two eggs from the fridge, teases him while making tomato and egg stir-fry.
+She does not know this casually shot footage will become a memory he replays for the rest of his life.
+
+She is happy, vivid, a little playful. She leans into the lens, raises a finger to mock-scold him, and laughs at his teasing. Do not make her sad, crying, wistful, or melodramatic. All regret belongs to the person watching the footage.
+
+[Color &amp; Photographic Texture]
+
+Private footage shot indoors at night on a small 2010s digital camera.
+
+An old kitchen in an ordinary Chinese home: old refrigerator, spatulas and strainers hanging on the wall, slightly crowded countertop, lived-in clutter. No modern luxury kitchen, no showroom.
+
+A warm yellow tungsten bulb overhead; cold white light spills from the open fridge, alternating naturally across her face. Low-saturation warm brown-gray palette, slight film grain and shadow noise, period texture and a faint tear-stained feeling. No heavy orange filter, no influencer filter.
+
+Allow slight underexposure on faces and local overexposure on the bulb and fridge light. Keep autofocus hesitation, slight motion blur, and natural exposure shifts. Avoid over-smoothing, plastic skin, influencer faces, commercial lighting, and oversharpening.
+
+[Camera Movement]
+
+Husband's first-person POV throughout, handheld, eye-level or slightly low angle, 0.4–2m from her, as if sitting at the kitchen doorway watching her.
+
+Keep real breathing and slight shake. The camera occasionally fails to follow her movement; when she leans close, her face may briefly fill or break past the frame edge, and long hair may sweep the lens edge. The opening may be out of focus and blurry, then slowly find focus.
+
+Avoid gimbal glides, mechanical slow push-ins, drone views, and deliberate orbits. No exaggerated acting or MV-style posing.
+
+[Exact Shot Timeline]
+
+00.00–04.60s
+Opening out of focus. Blurry frame; only a pale floral apron on the counter is discernible. The camera clumsily searches for focus; the small flowers on the apron slowly sharpen. Offscreen, faint sounds of the husband setting things down. She is not in frame. Soft dissolve.
+
+04.60–09.30s
+She appears at the kitchen doorway, tying the floral apron at her waist as she walks, natural and practiced, the ties knotted behind her. Noticing he is filming, she bends close to the lens, hands behind her back tying the apron, and smiles softly at the camera as if looking at a man who leaves her helpless. She says gently: &quot;You must be hungry? I'll cook for you.&quot; Lip movement, breathing, and expression must sync precisely with the voice.
+
+09.30–12.80s
+Dissolve to the fridge. She opens the door; cold white light falls on her profile. She takes out two eggs, turns, raises them toward the lens and gives them a little shake, slightly smug, smiling: &quot;Tomato and egg, wait a bit, almost ready.&quot; The fridge behind her holds ordinary household food and jars, not ad-perfect neatness.
+
+12.80–16.80s
+Extreme close-up. She leans very close to the lens, raises one finger, and mock-seriously scolds her husband, then breaks into laughter mid-sentence, eyes curving: &quot;Don't keep staring at me, say something.&quot; This is the most intimate shot in the film. Her face fills the frame, long hair falls beside her face, skin has real texture, no smoothing.
+
+16.80–22.00s
+Dissolve back to medium close-up. She stands in the kitchen talking to her husband; first a pursed-lip smile, then she laughs aloud at an offscreen remark, shoulders shaking slightly, smile growing. Laughing, she reaches toward the lens; her palm gradually covers the frame, and it dissolves away at the most natural moment of laughter. No full lines here, only natural laughter and brief responses.
+
+22.00–27.20s
+A steaming plate of tomato and egg stir-fry enters frame first, steam rising slowly. Then she appears holding the plate, tilts her head slightly toward her husband, offers the plate toward the lens, and says softly: &quot;Sit down.&quot; She leans close to the camera, plate resting in the lower-left corner, and gives the warmest, brightest smile in the film.
+
+27.20–28.00s
+At the peak of her brightest smile, with steam still rising, hard cut to black. No fade-out, no lingering dish close-up, no end credits. It should feel like an old tape suddenly stopping.
+
+[Sound Design]
+
+Preserve authentic kitchen ambience throughout: fridge door opening, light clinks of bowls and utensils, faint distant sizzling and stir-frying, never overpowering voices.
+
+Her voice is gentle and natural, paced like a wife speaking softly to her husband as he comes home, with a hint of laughter. No announcer tone, no crying voice. Four lines of dialogue appear at the exact timeline points with accurate lip sync:
+&quot;You must be hungry? I'll cook for you.&quot;
+&quot;Tomato and egg, wait a bit, almost ready.&quot;
+&quot;Don't keep staring at me, say something.&quot;
+&quot;Sit down.&quot;
+
+Use low, restrained nostalgic piano or strings, always under voices and ambience, like a faint emotional undertone in memory. No narration, no extra dialogue, no transition sound effects, no horror atmosphere.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
@@ -100,6 +186,8 @@ Maintain clarity shifts at three distances. First push: focus on eyes behind nos
 Avoid face drift, sudden pupil-size changes, mismatched eye direction, over-beautification. Do not render fine hair as black line art stuck to skin; no strands through eyeballs/pine trunk or multiplying. No shoulder dislocation, extra arms, or unknown hands at frame edge. Each shoulder trim stays connected at both ends; no breaks, slipping or vanishing; fabric never transparent. Dress keeps pink base in shade; exclude large brown patches, neon pink, purple gradients, skin-tinting pink filter. Exclude static background, looped tree shadows, bent deformed trunks, pine switching sides, passerby turning to steal focus. No slow-motion freeze, loop replay, white flashes, orbit shots or random zooming. Keep natural shadows and brief overexposure. No subtitles, black bars, stickers, timecode, watermark, belly bulge, pregnancy or protruding abdomen.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/kamakura-seaside-tram-station-girl-glances-back"><img src="../assets/thumbs/kamakura-seaside-tram-station-girl-glances-back.jpg" alt="Kamakura Seaside Tram Station Girl Glances Back" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/kamakura-seaside-tram-station-girl-glances-back">Kamakura Seaside Tram Station Girl Glances Back</a></strong><br/>
@@ -148,8 +236,6 @@ No face swap, identity drift, changing features, sudden eye-size change, abnorma
 16:9 horizontal, 10 seconds, 24fps. Keep four distinct live-action shots: two direct hard cuts and one natural overexposure transition. The four rhythms must differ clearly: Shot 1 slow, curious look-back; Shot 2 relaxed walking, lightly swinging earphone cord; Shot 3 sudden fast turn, black hair flung outward; Shot 4 side-on stop, slow head tilt and close approach, ending on close eye contact. Prioritize facial consistency, clear shot-size differences, realistic long-hair inertia and final eye connection. Authentic summer seaside travel feel, like rediscovered youthful footage from years later.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup"><img src="../assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="Cinematic Single Tear Extreme Close-Up in Snow" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup">Cinematic Single Tear Extreme Close-Up in Snow</a></strong><br/>
@@ -191,6 +277,8 @@ Negative Prompt:
 beauty filter, skin smoothing, oversaturated, cartoon, text watermark, extra fingers, facial distortion, outfit change, hair clipping, flickering</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film"><img src="../assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="Sanya Beach White Dress Youth Short Film" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film">Sanya Beach White Dress Youth Short Film</a></strong><br/>
@@ -211,8 +299,6 @@ Shot 3 | Second Eye Contact in Bright Skylight: Clean cut to a tighter facial cl
 [Negative Prompt] No face swapping, facial drift, abnormal pupils, misaligned gaze, influencer face, heavy skin smoothing, plastic skin, heavy makeup, exaggerated beauty filters, protruding belly, distorted proportions, extra limbs, outfit color shift, missing straps, transparent fabric, hair clipping through face, spontaneously growing hair, uncontrolled gale, manually brushing hair aside, sudden laughter, stiff posing, waving, speaking, repetitive head turning, looping motion, teleporting background, tilted horizon, frozen waves, excessive bokeh, heavy sunset filters, frequent zooming, slow motion, cartoon look, CG look, subtitles, watermarks, black bars, stickers.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll"><img src="../assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="Summer Stroll at an Old Southern Fishing Harbor" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll">Summer Stroll at an Old Southern Fishing Harbor</a></strong><br/>
@@ -382,6 +468,5 @@ Avoid face-shape drift, pupil-size jumps, diverging eye lines, and excessive bea
 Exclude a static background, looping tree shadows, bending trunks, the pine swapping sides, and the passerby suddenly turning to steal the shot. No slow-motion freeze, repeated playback, consecutive white flashes, orbiting shots, or frequent unmotivated zooming. Preserve natural shadows and brief overexposure. No subtitles, no letterboxing, no stickers, no timecode, no watermark, no bulging abdomen, no pregnancy, no protruding belly.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

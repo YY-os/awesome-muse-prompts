@@ -8,7 +8,7 @@
 
 Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.
 
-**2** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**3** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -16,6 +16,30 @@ Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics 
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/paper-cut-shadow-puppet-live-action-dance-mv"><img src="../assets/thumbs/paper-cut-shadow-puppet-live-action-dance-mv.jpg" alt="Paper-Cut Shadow Puppet to Live-Action Beat Dance MV" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/paper-cut-shadow-puppet-live-action-dance-mv">Paper-Cut Shadow Puppet to Live-Action Beat Dance MV</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Nidefq_/status/2138077222791749946">x.com</a></sub><br/><sub>#Oriental Aesthetics #Cinematic #Creative Style</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/paper-cut-shadow-puppet-live-action-dance-mv"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>15s, 9:16 vertical, photorealistic cinematic MV, paper-cut shadow puppet transforming into a live human. Use the attached image as the sole character reference: same face, 25 years old, long black hair, white fox ears; gold hair crown and buyao hairpin, red floral mark between the brows, red-and-gold peony-embroidered ancient-style long dress, wide black waist sash with gold ornaments. Never show the reference sheet or any extra text.
+
+A graphic space built from black, white, red, and gold: solid-color backgrounds, paper-cut patterns, flame halftones, print texture, silhouettes, negative-film inversion, switching on beat.
+
+0–3s: centered on a black background, a glowing white shadow-puppet screen; she appears as a red paper-cut shadow puppet on the screen, flat openwork patterns, gold rivets at the joints, faint control-rod shadows behind, arms and head moving mechanically to 150 BPM, fisheye close-up pushing in.
+
+3–5s: on the accent, the puppet screen tears down the middle, red paper-cut shards fly; she reaches a real hand through the tear, grips the screen edge, her face shifts from flat paper-cut to a human face, leaning close to the lens and winking.
+
+5–12s: fully human, she dances a beat-synced MV routine in the black-red-gold graphic space: fast hand gestures, sharp turns, wide sleeves whipping, skirt flying, finger pointing at camera, head tilt with a slight smile; alternating fisheye close-ups, Dutch angles, snap zooms, and fast whip pans; paper-cut shards and red petals swirl on beat; on accents, 2–4 frame flash cuts of pupils, the floral brow mark, buyao tassels, fingertips.
+
+12–15s: she steps back, her body flattens back into a red paper-cut shadow puppet, freezes on the white screen, control-rod shadows retract; final accent cuts to black, echoing the opening for a seamless loop.
+
+Music: 150 BPM experimental electronic, hyperpop, industrial bass, breakbeat, Chinese plucked strings and shadow-puppet gong/drum samples. Instrumental only, no dialogue or subtitles. Keep the same face and outfit in every shot, no morphing.
+
+Live-action sections: ancient-style portrait photography quality, real skin, hair strands, silk embroidery, and metal textures; no CG, game, or anime look. Puppet sections: authentic red paper-cut texture, sharp openwork edges. Strictly no clipping: maintain real spatial depth and occlusion order among hands, arms, long hair, wide sleeves, skirt hem, buyao tassels, and paper shards; during the screen tear, hand and screen edge must have clear layering, no blending or misalignment.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/china-in-a-drop-of-ink"><img src="../assets/thumbs/china-in-a-drop-of-ink.jpg" alt="China in a Drop of Ink" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/china-in-a-drop-of-ink">China in a Drop of Ink</a></strong><br/>
@@ -74,6 +98,5 @@ Negative Prompt: No four eyes, duplicate eyes, double-face dissolve, eye afterim
 Pacing: 1s: viewers sense a presence deep in the peaks. 3s: a massive forepaw breaks the cloud sea. 6s: the beast's impossible scale sinks in. 9s: the deity's face fills the entire sky—while the tiny red-clad woman, cloak and hair whipping in the wind, never takes a step back.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

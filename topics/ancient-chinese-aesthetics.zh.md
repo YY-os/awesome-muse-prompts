@@ -8,7 +8,7 @@
 
 精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。
 
-本专题共收录 **2** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
+本专题共收录 **3** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
 
 </div>
 
@@ -16,6 +16,30 @@
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/paper-cut-shadow-puppet-live-action-dance-mv"><img src="../assets/thumbs/paper-cut-shadow-puppet-live-action-dance-mv.jpg" alt="剪纸皮影转真人古风卡点舞MV" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/paper-cut-shadow-puppet-live-action-dance-mv">剪纸皮影转真人古风卡点舞MV</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Nidefq_/status/2138077222791749946">x.com</a></sub><br/><sub>#东方美学 #电影感 #创意风格</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/paper-cut-shadow-puppet-live-action-dance-mv"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>15秒，9:16竖屏，照片级写实电影感MV，剪纸皮影转真人。将附带图片作为唯一形象依据：同一张脸，25岁，黑色长发，白色狐耳；金色发冠与步摇，额间红色花钿，红金色牡丹刺绣古风长裙，黑色宽腰封配金饰。绝不能露出设定表或多余文字。
+
+画面为黑、白、红、金构成的图形空间：纯色背景、剪纸纹样、火焰半调、印刷质感、剪影、负片反转，随节拍切换。
+
+0-3秒：黑色背景中央一张发光的白色皮影幕布，她是幕布上红色剪纸皮影的形象，平面镂空花纹，关节处有金色铆钉，背后隐约有操纵杆的影子，随150拍节奏机械地摆动手臂和头，鱼眼特写推近。
+
+3-5秒：重音处皮影幕布从中间撕裂，红色剪纸碎片飞溅，她从撕裂处探出真人的手，抓住幕布边缘，脸部从平面剪纸变成真人面孔，贴近镜头眨眼。
+
+5-12秒：她完全变成真人，站在黑红金图形空间中跳MV卡点舞：快速手势、利落转身、宽袖甩动、裙摆飞扬、手指指向镜头、歪头浅笑，鱼眼特写、荷兰角、瞬间变焦、快速甩镜交替，剪纸碎片和红色花瓣随节拍飞舞，重音处2-4帧闪切瞳孔、花钿、步摇、指尖。
+
+12-15秒：她后退一步，身体重新压平变回红色剪纸皮影，回到白色幕布上定格，操纵杆影子收起，最后一个重音切至黑屏，首尾呼应可循环。
+
+音乐：每分钟150拍，实验电子乐、超流行音乐、工业贝斯、碎拍、中国拨弦乐器与皮影戏锣鼓采样。纯器乐，无对白或字幕。每个镜头保持同一张脸和同一套服装，不发生形变。
+
+真人段落为古风写真质感，真实皮肤、发丝、丝绸刺绣和金属质感，不要CG感、不要游戏感、不要动漫感。皮影段落为真实红色剪纸质感，镂空边缘锐利。严格禁止穿模：双手、双臂、长发、宽袖、裙摆、步摇流苏、剪纸碎片之间保持真实空间深度和遮挡顺序，撕裂幕布时手与幕布边缘层次分明，不得融合错位。</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/china-in-a-drop-of-ink"><img src="../assets/thumbs/china-in-a-drop-of-ink.jpg" alt="一滴墨里的中国" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/china-in-a-drop-of-ink">一滴墨里的中国</a></strong><br/>
@@ -119,6 +143,5 @@
 而那个渺小的红衣女子，披风长发在风中飞扬，始终没有后退一步。</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

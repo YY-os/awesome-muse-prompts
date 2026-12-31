@@ -8,7 +8,7 @@
 
 Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos.
 
-**5** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**9** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -58,6 +58,169 @@ Negative prompt: face swap, outfit change, character changes after the transitio
       </details>
     </td>
     <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/paint-layer-character-build"><img src="../assets/thumbs/paint-layer-character-build.jpg" alt="Paint-Layer Character Build" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/paint-layer-character-build">Paint-Layer Character Build</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Harry_Atomi/status/2137910213974130721">x.com</a></sub><br/><sub>#Creative Style #Cinematic #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/paint-layer-character-build"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Use [your uploaded reference image] as the sole, exact reference for the character's appearance. Fully preserve the face, hairstyle, body proportions, clothing, accessories, materials, colors, and overall visual style.
+
+In empty 3D space, create a fast, mesmerizing cinematic sequence in which the character is built from layered paint. No canvas, no floor, no studio, no environment, no pre-existing outline.
+
+Construction starts at the feet and advances upward continuously and connectedly. Nothing appears all at once, and no isolated body part may form independently in empty space. Each new section must grow directly from the section below it, so the character feels physically built upward from the feet.
+
+Paint itself is the building material, not a decorative effect applied over a finished character. Fresh paint constantly surges, wraps, and deposits layer by layer. The first pass builds rough volume. Later passes refine anatomy, clothing mass, and silhouette. Further passes handle folds, seams, facial structure, hair, and surface details. Once an area is complete, its paint effect vanishes, leaving only the final character material. Visible paint exists only at the active construction frontier, where the next section is still forming.
+
+The character must not stay still during construction. As each new body region forms, it begins moving naturally. Feet plant and adjust, legs shift weight, hips rotate, torso twists, shoulders open, arms flow and extend, hands articulate, neck turns, and the head lifts and starts moving as it forms. The growing body should feel alive before completion, as if motion and form are born together. Hair and clothing react dynamically to these movements and to the inertia of flowing paint.
+
+Start with the feet, where densely accumulated paint forms shoes and soles, then build upward through ankles and calves. Calves extend to knees and thighs, thighs to hips and torso, torso to shoulders and arms, arms to hands and fingers, then upward to neck, head, face, and hair. Clothing and accessories must appear from their correct attachment points as part of the same upward build.
+
+Use different paint behaviors for different materials. Thick impasto strokes build the main clothing mass and silhouette shapes. Broad painterly strokes define anatomy and volume. Narrower marks trace seams, folds, and accessory contours. Softly blended paint handles skin and organic surfaces. Dense, glossy paint compresses into metal or hard costume elements. Hair grows from the completed scalp, refined through elongated, flowing strokes into the exact hairstyle of the reference image. All paint colors must come directly from the reference palette.
+
+Keep the camera highly dynamic and cinematic while always following the upward build. Stay tight to the active frontier and rise with it. Use rapid vertical ascents, fast push-ins, wide arcing orbits, tight spirals, whip-like direction changes, and macro fly-bys. Skim across wet paint as it sets into surface, orbit half-formed anatomy, then rise as the next section connects above. Shift scale frequently, from extreme close-ups where brush texture becomes fabric weave, skin detail, or an accessory edge, to wider views of the half-built body moving through space.
+
+Motion intensity should escalate with construction. Early movement can be subtle and structural; as more of the body completes, it becomes increasingly expressive. By the time torso and arms form, the character should already perform fluid, dynamic, visually striking motion, not wait in a neutral pose. The fully formed character should end in a powerful dynamic reveal, not a static model pose.
+
+The face is the last major element completed. First form neck and head structure, then layer paint to build facial volume, eyes, nose, lips, skin details, and the exact identity from the reference. Hair comes last, growing upward and outward from the finished scalp, flowing paint strokes gradually locking into the final hairstyle while still reacting to the character's movement.
+
+Keep the entire sequence extremely fast-paced, vertically driven, richly detailed, and hypnotic. No slow motion, no disconnected floating parts, no teleporting anatomy, no duplicate limbs, no broken anatomy, no redesign, no extra props, and no paint residue left on completed surfaces.
+
+End at peak momentum as final facial details, hair strands, and costume micro-details lock into place. The last active paint strokes sweep rapidly up the remaining unfinished area, convert it to final material, then vanish, leaving only the complete character exactly matching the reference. Finish on a dynamic final action beat as the camera delivers one last energetic reveal.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/paint-buildup-character-video"><img src="../assets/thumbs/paint-buildup-character-video.jpg" alt="Paint-Built Character Rising Upward" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/paint-buildup-character-video">Paint-Built Character Rising Upward</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/JustJackAI/status/2137864227654340786">x.com</a></sub><br/><sub>#Creative Style #Cinematic #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/paint-buildup-character-video"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Use the reference image as the sole, exact reference for the character's appearance: preserve face, hairstyle, body proportions, clothing, accessories, materials, colors, and overall visual style. In an empty 3D space, create a fast, mesmerizing cinematic sequence in which the character is built from layered paint. No canvas, floor, studio, environment, or pre-existing silhouette. Construction begins at the feet and advances upward in one continuous, connected flow. No part appears simultaneously, and no isolated body part may form independently in empty space; each new section must grow directly from the section below, making the character feel solidly built upward from the feet. Paint itself is the construction material, not a decorative surface effect on a finished character. Fresh paint constantly surges, wraps, and deposits layer by layer. The first pass builds rough volume; later passes refine anatomy, clothing volume, and silhouette; further passes add folds, seams, facial structure, hair, and surface details. Once an area is complete, the paint effect vanishes, leaving only the final character material. Visible paint exists only at the active construction front, where the next section is still forming. The character cannot remain still during construction. As each new body region forms, it begins natural movement: feet plant and adjust, legs shift weight, hips turn, torso twists, shoulders open, arms flow, hands flex, neck turns, and the head lifts and moves as it forms. The growing body should feel alive before completion, as if motion and form are born together. Hair and clothing react dynamically to these movements and the paint's flow inertia. Starting at the feet, dense accumulated paint forms shoes and soles, then builds ankle and calf. Calf extends to knee and thigh, thigh to hips and torso, torso to shoulders and arms, arms to hands and fingers, then upward to neck, head, face, and hair. Clothing and accessories must emerge from their correct attachment points as part of the same upward build. Use different paint behaviors for different materials: heavy impasto strokes build major clothing volume and silhouette; broad painterly strokes define anatomy and mass; narrower marks outline seams, folds, and accessory edges; softly blended paint handles skin and organic surfaces; dense glossy paint compresses into metal or hard clothing elements. Hair grows from the completed scalp in elongating, flowing strokes, refining into the exact reference hairstyle. All paint colors must come directly from the reference palette. Keep the camera highly dynamic and cinematic, always following the upward build. Stay close to the active front and rise with it. Use swift vertical ascents, fast push-ins, wide arc orbits, tight spirals, whip-like direction changes, and macro fly-bys. Skim past wet paint setting into surface, orbit around anatomy not yet fully formed, then continue upward as the next section connects. Frequently change scale, from extreme close-ups where brush texture becomes fabric weave, skin detail, or accessory edge reveal, to wider views of the half-built body moving in space. Motion intensity escalates with construction: early moves can be subtle and structural; as more of the body completes, movement becomes more expressive. By the time torso and arms form, the character should already be performing fluid, dynamic, visually striking movement, not waiting in a neutral pose. The fully formed character should finish with a powerful dynamic reveal, not a static model pose. The face is the last major completion. First form neck and head structure, then layer paint to build facial volume, eyes, nose, lips, skin detail, and exact reference identity. Hair comes last, growing upward and outward from the completed scalp, flowing paint strokes gradually setting into the final hairstyle while still reacting to movement. Keep the sequence very fast-paced, vertically oriented, richly detailed, and hypnotic. No slow motion, no disconnected floating parts, no teleporting anatomy, no duplicated limbs, no broken anatomy, no redesign, no extra props, and no paint residue left on finished surfaces. Finish at peak momentum as final facial details, hair strands, and clothing micro-details lock into place. The last active paint strokes sweep quickly upward across remaining unfinished areas, converting them to final material state and disappearing, leaving only the complete character exactly matching the reference. End on a dynamic final motion beat as the camera delivers one last energetic reveal.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/blue-sword-shadow-heroine-birth"><img src="../assets/thumbs/blue-sword-shadow-heroine-birth.jpg" alt="Blue Sword Shadow: Birth of a Heroine" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/blue-sword-shadow-heroine-birth">Blue Sword Shadow: Birth of a Heroine</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/woshiyiziyu/status/2137885688830009525">x.com</a></sub><br/><sub>#Oriental Aesthetics #Cinematic #Creative Style</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/blue-sword-shadow-heroine-birth"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Blue Sword Shadow · Birth of the Heroine
+
+Video specs: 15s, 9:16 vertical, 4K, live-action cinematic, ultra-fast paint construction art, dynamic cinematography, extreme detail.
+
+1. Reference lock
+Character: use Reference Image 1 as the sole character appearance reference. Strictly preserve the heroine's face shape, features, blue eyes, long black hair, hairstyle, blue gem hair ornament, body proportions, blue-purple gradient gauze dress, black-silver light metal armor, black thigh-high boots. Do not change costume design or colors.
+Weapon: use sword #1 in Reference Image 2 as the sole weapon. Precisely reproduce the silver blade, blue decorative patterns, black-silver hilt, blue gem, intricate silver guard, and the single blue tassel at the pommel. No extra swords; do not alter the sword design.
+
+2. 15-second timeline
+00.00–02.00 | Feet condense, heroine emerges
+Pure empty 3D space, no ground, canvas, or pre-existing figure outline. Camera starts extreme close-up; dense blue-purple, silver-white, and black paint rapidly converges upward from below frame. First forms the black thigh-high boots, then rises along ankles and calves; black-silver armor and metal details appear simultaneously. Paint wraps, stacks, compresses, transforming into real leather, metal, and fabric. Feet subtly adjust stance; the figure feels alive.
+
+02.00–04.00 | Legs and skirt rapid formation
+Camera pushes rapidly upward, close to the forming body. Paint grows continuously along knees, thighs, and waist. Blue-purple gauze spreads from waist to both sides; layered skirt builds through flowing brushstrokes; black-silver waist armor, metal details, and blue gems form in sequence. Body begins a natural turn, weight shifts leg to leg; skirt sways realistically.
+
+04.00–06.00 | Torso, arms, sword born
+Camera orbits upward fast. Paint builds abdomen, chest, shoulders, and arms upward from waist; black-silver pauldrons and fine costume details quickly form. As the right hand forms, silver-blue paint gathers in the palm, extends outward, and rapidly constructs sword #1 from Reference Image 2. Hilt, blue gem, silver guard, and slender blade form in sequence; the single blue tassel hangs naturally from the pommel. Right hand naturally grips the hilt; wrist begins a slight turn.
+
+06.00–08.00 | Neck, head, face form
+Camera rises fast from shoulders to head. Fine blue-white paint builds neck, jawline, facial contours, nose bridge, lips, and eyes layer by layer. Finally accurately restores the heroine's face from Reference Image 1; cool blue eyes gradually appear. Long black hair grows rapidly outward from the crown; blue gem hair ornament and dangling earrings form simultaneously. Hair flies naturally as the body turns.
+
+08.00–10.00 | Construction complete, first sword dance
+All remaining paint quickly solidifies into real materials. Heroine fully formed. Holding the sword in her right hand, she flips her wrist fast; the long sword carves a graceful, sharp arc outward from her side. Blue tassel trails backward by inertia. She turns her waist simultaneously; skirt and long hair fly with motion. Camera sweeps rapidly from hilt along blade in a close dynamic tracking shot.
+
+10.00–12.50 | High-speed spin, fierce sword moves
+Heroine steps forward, spins half a turn quickly. Right hand executes a clean horizontal slash, then flows into an upward lift; continuous, fast, powerful. Camera rapidly orbits the sword trajectory, briefly cuts to a low-angle upward shot to emphasize her heroic posture. Long hair, gauze skirt, and pommel tassel show real motion inertia. No magic beams, no exaggerated energy explosions; focus on realistic sword technique and cinematic impact.
+
+12.50–15.00 | Final pose, cinematic reveal
+Heroine turns smoothly, right hand points the sword diagonally forward, left hand opens naturally. She takes half a step forward, blade steadies, completing a commanding yet elegant finishing pose. Camera pulls back fast and lowers slightly, showing full figure, costume, and sword. She lifts her gaze slightly, blue eyes directly into camera, expression cool, confident, heroic. In the final instant, all residual paint vanishes, leaving only the fully real heroine and refined long sword. Ends on her cool sword-holding pose.
+
+3. Cinematography &amp; visual requirements
+9:16 vertical framing throughout; heroine always the visual center. Construction phase: high-speed vertical push-in, macro passes, rapid orbit, continuous rise. Action phase: close tracking, blade close-ups, low-angle upward shots, rapid orbit. Camera movement must have clear direction and spatial continuity. Paint exists only in areas being constructed; completed parts immediately become real materials. Palette: blue-purple, silver-white, black; bright, clear, refined. Face, costume, hair ornament, and weapon remain highly consistent throughout.
+
+4. Prohibitions
+No anime face, game CG, plastic skin, cartoonization. No sudden full-body appearance, floating or disconnected body parts. No costume redesign, no color changes. No weapon deformation, bent blade, altered hilt, duplicate swords, or multiple tassels. No extra limbs, deformed fingers, clipping through sword grip. No slow motion, static posing, meaningless cuts.
+
+Core goal: within 15s, complete the full visual process from paint construction to real heroine birth, high-speed sword dance, and final heroic reveal.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/doujie-jk-outfit-change-pick-one"><img src="../assets/thumbs/doujie-jk-outfit-change-pick-one.jpg" alt="Doujie JK Outfit Change: Pick One" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/doujie-jk-outfit-change-pick-one">Doujie JK Outfit Change: Pick One</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/songguoxiansen/status/2138174732495450527">x.com</a></sub><br/><sub>#Portrait #Fashion #Interactive</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/doujie-jk-outfit-change-pick-one"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>29 s, 16:9 landscape, 24 fps, Mandarin. Real fullscreen computer recording. In a live-wallpaper scene, an adult female protagonist and her husband at the computer play a weekend JK outfit either-or. Opens in her own everyday outfit, then shows two JK styles: sailor uniform and suit trousers. Fixed wide shot, one continuous take. First frame directly shows her seated on the living room sofa. Only this one adult woman appears.
+
+@Image1 is her four-view sheet. For facial features, take only the leftmost clear face close-up: keep face shape, eye spacing, brows/eyes, nose-lip contour, skin tone, light makeup. From the center front full-body, reference only below-neck body proportions and opening outfit; side and back views supplement short-hair silhouette, scarf wrap, garment cut. All angles have complete natural facial features. Scene is always the real living room; white-background four-view and collage never in frame.
+
+Throughout: dark brown side-parted chin-length bob, ends slightly tucked in, rounded neat nape. Facing camera, screen-left hair lies naturally along cheek, screen-right ear exposed. Only clothing/accessories change; face, part, hair length, body proportions, voice remain identical.
+
+Only two outfit changes, both completed after she fully exits frame right. First return: B sailor uniform; second: C suit trousers. The first shoe emerging from right edge each time belongs to the new look. From 16.3 s to final frame she wears C throughout; standing, bending knees, sitting, picking up cushion and speaking are one continuous performance.
+
+Top-left three desktop icons, thin taskbar at bottom. Dark gray wall with a small framed picture; black leather two-seat sofa on right; cool soft light from front-left lights her face; soft side light outlines black fabric against leather sofa. Framed-picture corners, sofa ends, floor line, desktop elements stay fixed. No cuts, push/pull, zoom, or tracking.
+
+When standing, body centerline at ~74% frame width, half a step behind original seat. Hair top ~10% from top; soles ~88% frame height; both shoes and floor beneath clearly visible. She enters/exits laterally along sofa front, always same distance from camera. Same framing standing and sitting.
+
+Leave clean dark gray wall at left middle. The nine quoted dialogue lines are voice-only, once each in order. No subtitles, dialogue icons, waveform, or added UI text.
+
+Her voice natural and bright, lip-sync Mandarin. Husband off-screen replies three times, slightly lower, slight mic texture. She listens with lips closed when he speaks. No one else speaks otherwise. Soft no-vocal electronic music ducks under dialogue. Footsteps only when shoes land; cloth sounds and two reveal chimes quieter than dialogue.
+
+0–2.8 s | Opening A
+She sits on right side of black leather sofa, exactly in @Image1's black fine-ribbed fitted long-sleeve top, black bodycon mini skirt, smoky sheer black tights, glossy black pointed-toe stiletto heels. Sleeves to wrist, straight hem. Brick-red chunky-knit long scarf thickly layered at neck, crossed in front, one end hanging down past waist, other tucked inside. Scarf top edge below chin, lips and jawline visible.
+The single black rectangular cushion rests flat on her lap, scarf end over it. She looks at camera, fingertips lightly neatening short hair by ear, smiling as she speaks: first two words, one-beat pause, finishes around 2.5 s.
+'Tell me… what do you want to see today?'
+
+3.0–3.9 s
+Husband off-screen: 'JK.' Spells J and K as two English letters. She nods with lips closed.
+
+4.5–5.9 s
+She smiles, 'Okay, give me a second.' Grips both sides of cushion, starts moving screen-left.
+
+5.9–9.3 s
+She sets cushion securely on left adjacent seat near center seam, releases hands. Scarf end slides back to front. Feet planted, she rises straight, briefly shows opening full-body look, then walks right along sofa front. Scarf leaves with her. 8.3–9.3 s hold empty sofa for one second, cushion remains on left adjacent seat.
+
+9.3–11.6 s | Look B · Japanese JK sailor uniform
+First bright chime. She walks back from right in white long-sleeve sailor top, navy blue large sailor collar and navy cuffs each with two parallel white lines, navy bow at chest. Blue-gray plaid pleated skirt above knee, crisp pleats, white calf socks, black flat loafers.
+Entering, she playfully says first half; standing front, fingertips lightly touch one side of bow, other hand relaxed down, asks second half to camera. Finishes ~11.4 s; sailor collar, pleats, white socks, both black flats clearly visible.
+'Ta-da… hubby… how about this?'
+
+11.9–12.7 s
+Husband off-screen: 'Mm… not bad.' She smiles with lips closed, drops bow hand, turns body screen-right, pleated skirt sways.
+
+13.1–14.4 s
+She looks back and says brightly, 'Wait, there's another one.' Steps right while speaking.
+
+14.4–16.3 s
+She continues right; by 15.3 s skirt hem and both flats fully out of frame. Empty sofa held one full second, black cushion unchanged. Footsteps fade with her exit; only bed music remains.
+
+16.3–18.0 s | Look C · black JK suit trousers
+Second bright chime. She enters from right in glossy true-red pointed-toe stiletto heels, light crisp heel clicks. Black slim academy-style blazer, notch lapels, single-breasted two metal buttons, front naturally open. White pointed-collar shirt, burgundy plaid skinny tie. Pure black straight suit trousers in matching fabric, two straight creases, ankle length, exposing red uppers. Plaid only on skinny tie.
+She stops directly in front of original seat, facing camera, feet slightly staggered, one toe slightly out, clearly showing red uppers and stiletto profile.
+
+18.0–19.0 s
+Fingertips lightly stroke blazer lapel, showing white shirt and burgundy plaid skinny tie; looks confidently at camera: 'How about this one?'
+
+19.5–20.6 s
+Husband off-screen: 'This one looks good too.' She listens with lips closed, suppresses smile, stays standing. Only after he finishes does she release lapel, preparing to sit.
+
+20.6–24.8 s | Sitting continuously in C and retrieving cushion
+20.6–22.5 s: facing camera, feet parallel planted, right hand reaches back to cushion, knees bend, hips shift back, body lowers continuously into right seat behind her. Cushion compresses slightly under weight. Blazer front falls open naturally, skinny tie hangs along white shirt. Pure black trousers form natural creases at knees, each leg reaches ankle. Both true-red heels stay on feet, toes and heels touching floor.
+22.5–24.8 s: seated, she leans slightly screen-left, grips both sides of same black cushion, lifts, moves it back, lays flat on lap. Left adjacent seat now empty. Above cushion show black blazer lapel, white shirt, burgundy plaid skinny tie; below still clearly show both pure black trouser legs and both true-red heels. Only soft leather, fabric sounds and bed music.
+
+25.0–28.2 s
+Hugging cushion, she looks at camera with smug smile. First half crisp, brief pause, second half slower with light rising ending.
+'Your chances are used up. Which one do you want to keep, hubby?'
+
+28.2–29.0 s
+Still in same black JK suit, white shirt, burgundy plaid skinny tie, pure black suit trousers and true-red pointed-toe heels, seated on right side of sofa, hugging black cushion with both hands, head slightly tilted, smiling as she waits for his answer. Hold wide shot, natural ending.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/pajamas-to-black-dress-hard-cut-outfit-change"><img src="../assets/thumbs/pajamas-to-black-dress-hard-cut-outfit-change.jpg" alt="Pajamas to Black Dress Hard-Cut Outfit Change" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/pajamas-to-black-dress-hard-cut-outfit-change">Pajamas to Black Dress Hard-Cut Outfit Change</a></strong><br/>
       <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/WAdam_bossman/status/2133769219993157744">x.com</a></sub><br/><sub>#Portrait #Fashion #Creative Style</sub><br/>
@@ -80,6 +243,8 @@ Action chain &amp; cut (~5s total, one hard cut at 2.0s):
 Audio: no Chinese lyrics or narration, only strong electronic drum beat, with a heavy beat on the 2.0s hard cut. No subtitles, watermark, stickers or text; no additional people.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/rooftop-acappella-snap-to-sunrise"><img src="../assets/thumbs/rooftop-acappella-snap-to-sunrise.jpg" alt="Rooftop A Cappella: Snap to Sunrise" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/rooftop-acappella-snap-to-sunrise">Rooftop A Cappella: Snap to Sunrise</a></strong><br/>
@@ -111,8 +276,6 @@ Clear, gentle young female voice; natural English a cappella, no accompaniment. 
 One continuous shot throughout. Keep facial features, hairstyle, outfit, and building positions consistent. The character remains in place; only lighting and day-night change. No face swap, hairstyle change, deformed fingers, extra movements, subtitles, or watermarks.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/hair-flip-outfit-change-seaside-red-dress"><img src="../assets/thumbs/hair-flip-outfit-change-seaside-red-dress.jpg" alt="Hair-Flip Outfit Change: Seaside Red Dress" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/hair-flip-outfit-change-seaside-red-dress">Hair-Flip Outfit Change: Seaside Red Dress</a></strong><br/>
@@ -174,6 +337,5 @@ CONTINUITY: Exactly one makeover cut. Keep identity and kitchen layout consisten
 NEGATIVE: No music, extra cuts, slow costume morphing, flashing transition, face replacement, extra hands, warped fingers, duplicated spatula, residual apron after reveal, changing kitchen geometry, floating jewelry, exaggerated dancing, plastic facial anatomy, subtitles, logos, or watermarks.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

@@ -8,7 +8,7 @@
 
 First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments.
 
-**18** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**22** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -79,6 +79,154 @@ Both segments are continuous one-take shots internally, with a direct hard cut a
       </details>
     </td>
     <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/summer-memory-footage-seaside-crossing"><img src="../assets/thumbs/summer-memory-footage-seaside-crossing.jpg" alt="Summer Memory Footage at the Seaside Crossing" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/summer-memory-footage-seaside-crossing">Summer Memory Footage at the Seaside Crossing</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/EmperorXu69/status/2138120332942975119">x.com</a></sub><br/><sub>#Boyfriend POV #Coast #Retro</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/summer-memory-footage-seaside-crossing"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Aspect ratio: 16:9 landscape. Duration: 21s. Frame rate: 24fps. 9 shots total, all hard cuts between shots, no white flash, black fade or gradient transitions (except Shot 1, see below).
+
+Style: Japanese youth film, private travel footage, white-moonlight nostalgia, old digital camera texture. Realistic photography.
+
+Create a character card with quantified anatomy.
+
+[Lead Actress · Quantitative Identity Lock (strictly every frame, priority above all style descriptions)]
+Same young East Asian woman, 172cm tall. Head height 13.9%±2 of total height (~7.2 heads, head length ~24cm); leg length (hip joint to heel) 52.6%±2 (~90cm); neck 3.5% of height; shoulder width 1.6x head height; waistline at 35% of height; navel 37%; widest hip 45%; hip joint 47.4%; knee 31% from ground; ankle 7% from ground; waist/hip width 0.74; hip width roughly equals shoulder width; waist/shoulder width 0.72; calf/thigh 1.1; fingertips reach 56% of height; hand length ~0.5x head height; visible thigh gap. Hourglass grouping: full bust, very slim waist, round hips, balanced fuller thighs, slender calves, thin ankles, small head, narrow shoulders, long slim neck.
+
+Face locked item by item: oval face slightly rounded; face length/zygomatic width 1.36; facial thirds 1:1.1:1; temple width/zygomatic width 0.96; jaw width/zygomatic width 0.73. Single-eye width 25% of zygomatic width; eye height/width 0.62, round-with-length almond eyes, outer corners level and slightly downturned; iris 47% of eye width; IPD 52% of zygomatic width; eye spacing 1.1x single-eye width; medium-width double eyelids; long distinct lashes, upper lashes curled, lower lashes individually countable. Brow length 1.06x eye width; light-brown soft straight brows tapering naturally; brow-to-eye distance 0.32x eye width. Nose length 38% of face length; alar width 23% of zygomatic width; straight bridge, small rounded nose tip. Philtrum 7% of face length. Mouth width 34% of zygomatic width; total lip thickness 41% of mouth width; mouth-to-chin 20% of face length; chin rounded slightly pointed, not long. Profile prominence order: nose tip most prominent, then upper lip, then lower lip, chin slightly recessed; earlobe level with nose tip. Drift check: smaller eyes, larger mouth, pointed chin, elongated face—any one means a different person.
+
+Hair locked item by item: light chestnut-brown center-part long hair in big waves, large curls not small curls, not straight, thick volume; roots #4C2F24, mid-length highlights #6D412F, shadows #3F291E. Airy wispy bangs to the brows, tips about half an eye height below brows, sideburn strands on both sides. Front tips fall at 40–45% of body height; back fully covered, tips stop at waist. In sea wind these big waves move; curl and color do not darken at dusk or straighten; backlit tips have golden-brown rim light.
+
+Makeup and color lock: skin #ECC6BF fair with pink, no freckles or moles, soft dewy; iris #38231B deep warm brown; lips #B15158 pink dewy, gloss 3/5; blush #DDB7AD pale pink, low placement, intensity 1–2; clear light makeup level 2–3, pale pink-brown eyeshadow along lash line, thin eyeliner only at outer corner, subtle aegyo-sal highlight; short nude-pink glossy nails. No tattoos, stickers or red marks on chest, collarbone, shoulders or neck.
+
+Expression hard rules: closed-lip soft smile, never teeth; when smiling, mouth corners lift, eyes curve slightly, lips stay closed. Head tilts 5–10°; gaze soft at camera or 20–30° oblique. No chin resting, no cold glare, no half-lidded eyes. Only exception: in Shot 2 live singing, mouth shapes follow the attached original live female vocal; open singing mouth, no toothy laugh; immediately back to closed lips after singing.
+
+Same outfit and accessories all film: white sleeveless cotton dress, square neckline, lace-trim thin straps, bow tie at chest, above-knee length, skirt sways in sea breeze; light flat shoes. Thin-chain flower pendant necklace worn throughout, never disappears. No bracelets, no outfit changes, no jacket, hat or sunglasses.
+
+[Core Emotion]
+Summer footage found on an old camera years later. The filmer is her deeply loved boyfriend, first-person POV entire film. It was just an ordinary seaside trip; she does not know these moments will become a person's most precious memory. She is happy, vivid, natural, occasionally playful, occasionally shy. She does not know this is goodbye. No sadness, no crying, no melodrama; regret comes only from the viewer.
+
+[Cinematography &amp; Texture]
+Boyfriend first-person handheld, mostly eye level (Shots 4 and 5 slightly high angle), 0.5–3m from her, with breathing and walking shake; camera occasionally lags behind her; when she leans close her face may briefly leave frame; on turns long hair may sweep across lens; occasional focus hesitation then reacquire her eyes. Filmer never in frame, no hands visible. Avoid mechanical camera moves, drone, gimbal glide, orbit shots.
+2010s compact digital camera private footage: low saturation, cool gray-blue sea, pale apricot sky, soft white highlights, fine digital grain, shadow noise, slight motion blur, natural exposure shifts. Face may be slightly underexposed, sky may locally clip. Avoid excessive skin smoothing, commercial lighting, over-sharpening, heavy orange filter, plastic skin; realism applies to scene and light, not smoothing her face into a generic influencer face.
+Light progression strictly per shot, no early or late: Shots 1–2 blue-gray dusk, darker, car headlights on; Shot 3 hard cut to brighter gray-blue light; Shots 4–5 golden sunlight; Shot 6 pink-gray dusk; Shot 7 bright sea reflection; Shot 8 backlight gradually stronger; Shot 9 strong golden sunset backlight with highlight bloom.
+
+[9-Shot Exact Timeline (cut points frame-aligned to attached original audio)]
+Shot 1 00.00–00.17 (4 frames): dark seaside crossing, medium close-up, her hair blown by sea wind, mouth open singing, image has dissolve double-exposure ghosting, clears within 4 frames, then hard cut. No bright image.
+Shot 2 00.17–07.92 (continuous handheld one-take): evening seaside railway crossing, blue-gray twilight. She sings live into the sea breeze and approaches camera, face coming close until briefly out of frame; profile keeps singing, strong wind blows big waves across eyes and mouth, she gives a closed-lip smile and raises a hand to press hair; suddenly turns, long hair fills entire frame, back to filmer, camera catches up half a beat late; she turns back to profile, cups both hands near mouth and sings the final sustained note into the wind, camera slowly pushes to extreme close-up profile. Background: zebra crossing, crowd, cars and headlights, crossing signs. Lip movement and breath strictly synced to attached live female vocal.
+Shot 3 07.92–09.08: hard cut. Medium shot by crossing barrier, she stands still looking quietly straight into lens, a few big-wave strands cross her cheek, expression contained, closed lips no smile; white van and crossing equipment behind. Light and sound space brighten and open simultaneously on this frame.
+Shot 4 09.08–10.63: hard cut. Medium close-up, slight high angle at seaside crossing, golden sunlight; she tilts head 5–10° looking at lens, closed-lip smile slowly appears, white car drives past behind, distant sea glints, big waves blown to one side.
+Shot 5 10.63–12.29: hard cut. She turns and walks away, full-body follow from behind, white dress sways, big waves cover her back with tips at waist, walking toward railway tracks and coastal road, long shadow on road. No looking back.
+Shot 6 12.29–14.08: hard cut. Medium shot in front of seaside railing, facing camera; strong wind messes big waves across face, she squints, closed-lip smile grows; sea, coastal road, vehicles behind, pink-gray sky.
+Shot 7 14.08–15.38: hard cut. POV from tram window outward, railway tracks, coastal road, traffic and sea sweep past, window pillar crosses frame. She is not in frame.
+Shot 8 15.38–18.42 (continuous): medium close-up profile, watching a green and cream vintage tram pass behind, tram motion-blurred, passenger silhouettes in windows; she raises both hands to tidy wind-messed big waves, lowers head with a closed-lip smile, hands drop to neck side; tram leaves, sea and white car reappear. No cut mid-shot.
+Shot 9 18.42–21.00: hard cut. Strong golden sunset backlight at crossing, she turns to camera, tilts head 5–10°, leans in, closed-lip soft smile, golden-brown rim light on big waves, crowd, cars and crossing background; final look back at camera smiling, image ends on her smile, music fades. No added goodbye gesture.
+
+[Sound Design]
+Strictly use the full attached original audio track: fade in from 0.13s; Shots 1–2 live singing, sea wind low-frequency on mic, traffic and voices, lip-synced; at 07.92, same instant as the hard cut, official accompaniment enters (keep the brief dip 7.90–8.10); after that the song is off-screen background music, she does not lip-sync; 20.50–21.00 fade out end. No re-singing, no melody/timbre/tempo/rhythm change, no narration, dialogue, extra score or transition SFX.
+
+[Final Constraints]
+Same lead actress, same outfit, same-day trip, normal speed, realistic physics and hair dynamics, natural micro-expressions. No AI face-swap feel, facial feature drift, stiff smile, exaggerated acting, excessive slow motion, MV posing, text, subtitles or effects.
+Negative prompt enforced in full: toothy smile, open-mouth laugh, black long hair, dark brown straight hair, small curls, freckles, moles, chest tattoo/sticker/red marks, bracelets, pointed chin, melon-seed face, narrow long eyes, small iris, Western bone structure, influencer face, cold glare, half-lidded eyes, heavy makeup, red lips, high heavy blush, paper-thin body, big head, short legs, waist and hips same width, no thigh gap, chin resting on hand, outfit change, 2D, anime, illustration, plastic skin.
+The whole video should feel like the filmer once had an immensely happy summer. Realistic photography.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/sunset-overlook-pov-one-take"><img src="../assets/thumbs/sunset-overlook-pov-one-take.jpg" alt="Sunset Overlook POV One-Take" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/sunset-overlook-pov-one-take">Sunset Overlook POV One-Take</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/anycanv/status/2138028289952510330">x.com</a></sub><br/><sub>#Portrait #Boyfriend POV #Sunset</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/sunset-overlook-pov-one-take"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Character consistency is top priority: same person throughout — same face, same hairstyle, same outfit, no face swap. Identity is locked only to my original reference photo; do not substitute a regenerated character sheet. Strictly lock original facial features: large deep eyes, long lashes with pink eye makeup, straight brows, narrow oval face, small pointed chin, glossy pink lips — no drift. Only these may change: dark brown low bun with loose face-framing strands, white knit cardigan over beige ribbed camisole, pearl stud earrings, thin-chain pearl pendant necklace, light makeup. Forbidden: facial distortion, plastic skin, age shift, rounder/wider face, smaller eyes. Before delivery, pull one clear frontal frame and check eye shape/brows/nose/lips/chin/face shape against the original — if not the same person, do not deliver.
+
+30s, 16:9, single straight output, one continuous take, no cuts, no segmentation. Use the face from my video, same person throughout, character consistency top priority: same face, hairstyle, outfit — no face, hair or outfit changes. No subtitles, no watermark, no music; audio is her own original Chinese dialogue and laughter, lip-synced, with ambient bed of wind and distant crowd murmur. Her voice: young woman, natural clear Mandarin, warm and playful.
+Identity lock (by attachment order): image 1 character reference locks identity, hairstyle, outfit; image 2 scene reference locks dusk overlook layout and light; image 3 original photo locks identity, hairstyle, outfit; images 4–5 only reinforce the face — do not take their clothing or scene. She is a young adult East Asian woman: dark brown low bun, loose face-framing strands, white knit cardigan over beige ribbed camisole, pearl stud earrings, thin-chain pearl pendant necklace, light makeup.
+Scene: overlook platform after sunset; metal railing at left edge, dark silhouettes of winter-coated crowd back right, a viewer in light beige long coat raising a phone, gray-brown knit beanie seen from behind; blue-gray low clouds with pale gray-pink glowing band at cloud base, afterglow at the horizon. Blue-gray ambient base, soft slightly warm near-axis frontal light on her, low exposure, white cardigan softly luminous but not blown out. Eye-level camera, medium-telephoto, smooth movement with slight handheld feel, natural motion blur. This version must move: rich expressions, laughter and dialogue, camera moving in and out, subject walking — no long static staring.
+Beats (continuous 30s):
+0.0–2.0s: out-of-focus opening, railing and crowd fairly sharp in background, her face heavily defocused, blurred face at center-left.
+2.0–4.0s: rack focus to her eyes; she notices the lens, eyes brighten, smile lifts, loose strand falls across her nose bridge.
+4.0–8.0s: camera pulls back to medium shot revealing more railing, crowd and dusk sky. She faces camera smiling, head tilted slightly, says: &quot;You're here? I've been waiting so long.&quot;
+8.0–12.0s: playful grimace — she puffs her cheeks, scrunches her nose and winks, then laughs out loud, lightly waves at the lens while laughing: &quot;Stop filming, I'm not ready yet.&quot; Camera slowly pushes in.
+12.0–17.0s: sunset gaze — she turns, holds the railing and looks to the afterglow, walks two slow steps along the railing, profile rimmed by warm light, strands lifted by wind; camera pulls back to show afterglow and crowd silhouettes. She murmurs: &quot;The sunset glow is so beautiful today.&quot;
+17.0–22.0s: looking back — she turns back to the lens laughing, camera pushes to close-up; she tilts her head and makes a small heart with both hands beside her face, asking with a smile: &quot;Pretty?&quot;
+22.0–26.0s: leaning in to whisper — she bends toward the lens, lowers her voice: &quot;Come closer, I'll tell you a secret.&quot; Then laughs first, steps back half a pace, shoulders shaking with laughter.
+26.0–30.0s: ending — she steps back to medium shot, turns and walks two steps toward the crowd and afterglow, stops and looks back over her shoulder at the lens, waves goodbye: &quot;I'm off — watch the sunset with me again next time.&quot; Keep smiling through the end, no freeze frame.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/caught-filming-ambiguous-moment"><img src="../assets/thumbs/caught-filming-ambiguous-moment.jpg" alt="Caught Filming an Ambiguous Moment" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/caught-filming-ambiguous-moment">Caught Filming an Ambiguous Moment</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/DeepWhiteAI/status/2135298990547894740">x.com</a></sub><br/><sub>#Boyfriend POV #Handheld #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/caught-filming-ambiguous-moment"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Create a 15-second, 9:16 vertical live-action realistic lifestyle short video in first-person phone candid POV, with a private-life recorded feel and subtle ambiguous intimacy.
+
+The reference image only locks the woman’s face, outfit, hairstyle, and environment; it is not the video’s first frame. At the start, she is head down working intently, completely unaware of the camera.
+
+[Character]
+Adult woman with refined features, cool aloof air, black low bun, loose strands framing both cheeks, thin gold-rim glasses, loose black shirt, natural makeup, focused expression, mature intellectual big-sister aura.
+
+Nighttime private living room: beige curtains, cream sofa, white round table with laptop, clear glass water cup, and phone. Warm yellow indoor light mixes with cool white laptop screen light; quiet and comfortable.
+
+[00-05s | Secret observation]
+Camera on the sofa diagonally opposite, using phone telephoto lens, slight blurred foreground occlusion at frame edges, as if the shooter is stealthily raising the phone to film her.
+She leans slightly forward, eyes fixed on the laptop, fingers typing naturally, eyes shifting subtly with screen content, brows occasionally slightly knitted.
+Screen light reflects on her glasses and cheeks; she has no idea she is being filmed.
+
+[05-10s | Slow zoom in]
+Camera slowly performs phone digital zoom, from medium half-body shot to facial close-up, with very slight handheld shake and autofocus shifts.
+She lifts her index finger to gently push up her glasses, tucks the loose strand by her cheek behind her ear, and keeps watching the laptop.
+Calm, focused, lips relaxed, occasional blinks, steady breathing.
+Just as the lens gets closer, the shooter accidentally makes a faint sound.
+
+[10-15s | Sudden discovery]
+Her typing stops abruptly.
+Her eyes lift quickly, then her head rises slightly, and she looks directly into the camera.
+The shift from focused work to realizing someone is secretly filming must be fast, natural, and real.
+She stays silent and holds eye contact for two seconds, brows slightly raised, gaze carrying scrutiny, confusion, and faint pressure.
+The shooter seems guilty at being caught; the camera jolts slightly.
+Still looking at the lens, she shows an almost imperceptible smile and asks softly in a cool, lazy voice:
+“拍我干嘛？” (What are you filming me for?)
+Immediately the camera hastily tilts down, briefly sweeps across the tabletop, and ends naturally.
+
+[Style]
+One continuous take throughout; no scene or camera-position cuts. Real phone rear-camera candid texture, slight hand tremor, imperfect framing, real digital zoom, slight low-light noise, auto-exposure shifts, shallow depth of field, natural lifestyle lighting.
+Emphasize the instant she suddenly looks up into the lens, with strong immersion and a caught-red-handed heartbeat feel.
+She must not look at the camera in the first 10 seconds; discovery happens only in the final 5 seconds.
+
+[Sound]
+No background music. Keep quiet room tone, keyboard taps, fabric rustle, soft breathing. The final Chinese line is clear and natural, lip-synced, in a cool intellectual voice with a hint of a smile.
+
+[Negative constraints]
+No reference image as first frame; no direct gaze at camera at the opening; no early discovery of the camera; no posed acting; no exaggerated surprise; no frequent smiling; no mechanical head turns; no cinematic camera moves; no face morphing, disappearing glasses, over-smoothing, subtitles, or watermarks.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/gym-first-person-interactive-vlog"><img src="../assets/thumbs/gym-first-person-interactive-vlog.jpg" alt="Gym First-Person Interactive Vlog" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/gym-first-person-interactive-vlog">Gym First-Person Interactive Vlog</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/DeepWhiteAI/status/2135019139454620095">x.com</a></sub><br/><sub>#Boyfriend POV #Selfie Vlog #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/gym-first-person-interactive-vlog"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Create a 30s 9:16 vertical live-action realistic fitness vlog with a flirty, ambiguous mood, strong eye contact and first-person romantic feel; the viewer is her gym buddy training with her.
+[Reference rules] The uploaded image is only a reference for the adult woman's identity, facial features, hairstyle, body proportions, outfit and gym environment. Do not use it as the first frame or replicate its standing pose, action or composition. Start with a newly designed dynamic shot. Keep her refined features, long dark-brown curly hair, thin metal-frame glasses, white flower earrings, gray red-stripe activewear and white sneakers. Personality: confident, slightly mature 'big sister' aura, cool exterior, sweet smile; she enjoys camera interaction, teases the viewer and has natural flirty eye contact.
+[01 | 00-07s Gym: sudden approach] Open on an extreme close-up of her face. First-person POV, as if the viewer is sitting on a gym bench. She suddenly bends down from above toward the lens; strands of dark-brown hair fall on both sides, glasses reflecting strip lights. She gently pushes up her glasses with an index finger, looks down into the lens, raises a brow, smiles slowly and pauses half a second. Smiling softly: 'Why do you keep looking at me?' She leans closer and lowers her voice: 'Are we still working out?' She laughs, straightens up, backs away and gestures for the viewer to follow. Phone 0.5x ultra-wide, strong perspective shift, realistic slight handheld shake, feeling of being suddenly caught by her.
+[02 | 07-15s Dumbbell area: deliberately distracting] Quick cut to the dumbbell zone. Open with a ground-hugging ultra-wide low angle; white sneakers step past the lens, camera lifts fast with the movement and captures her picking up dumbbells. Cut to a 45-degree side-front medium shot: she holds light dumbbells and does alternating curls; hair now in a high ponytail, loose strands by her cheeks. While training, she looks through her glasses at the lens with a teasing smile: 'Count for me.' After two reps she suddenly looks at the viewer: 'What number was that?' Pause 0.6s, tilt her head slightly, with an I-knew-it expression: 'I knew you weren't counting.' Quick push-in to her face, catching the raised brow, light laugh and brief eye contact.
+[03 | 15-23s Yoga mat: close challenge] Cut to a quieter stretching area. Phone placed in front of the yoga mat at floor-level ultra-low angle; she faces the camera in a plank, framing her face, arms and full posture. Light sweat on her forehead, cheeks slightly flushed, loose strands falling, breathing faster. She looks up into the lens with a slightly challenging smile: 'Dare to compete with me?' Cut to a close-up of her eyes and face, holding eye contact: 'Whoever looks away first loses.' She stares seriously for two seconds, then laughs first, looks down and shakes her head lightly. Natural micro-expressions, flirty mood and a small private rapport.
+[04 | 23-30s Workout over: coming tomorrow?] First-person handheld camera in front of the gym mirror wall, background lights softly defocused. She has just finished; a white towel over her shoulder, clear water bottle in hand, flushed cheeks and natural workout sweat. She drinks, notices the camera is still filming, smiles, walks closer and reaches to take the phone; realistic handoff shake. Switch to close front selfie view. She brings her face close to the lens, looks at the viewer, voice gentler: 'You did well training with me today.' Pause half a second, slight brow raise: 'Coming again tomorrow?' Then a slightly smug smile, softly: 'Then it's a deal.' She blinks lightly, covers the lens and the image naturally fades to black.
+[Photography] High-pretty fitness blogger, private gym-buddy POV, flirty interactive short video, authentic iPhone footage, native social-media feel. Boldly use 0.5x ultra-wide, floor-level low angles, sudden face-to-lens closeness, first-person POV, fast push-ins, side tracking, focus pulls, handheld camera handoff and foreground-occlusion transitions. Emphasize distance changes as she enters camera space; strong contrast between wide views and extreme close-ups. Abundant real eye contact: she seeks the lens, occasionally looks off-camera, then returns. Dark gray-black premium gym, cool white strip lights, soft rim light, real skin texture, slight sweat highlights, natural post-workout flush, physically realistic hair movement.
+[Sound] Young adult female Mandarin original voice, sweet with a slightly low, lazy mature 'big sister' tone, like chatting alone with a familiar crush. Natural breath, pauses, light laughs and emotional shifts. Voice feels close in close-ups; lip sync strictly matches Mandarin lines. BGM: lightly flirty R&amp;B, soft electronic drums, bass, ~100 BPM. Keep real breathing, equipment clinks, fabric rustle and footsteps. BGM automatically lowers when she speaks close to camera.
+[Negative] No reference image as first frame, no copying its static stance, no slow photo zoom, no PPT-style animation, no face swap, disappearing glasses, outfit changes, facial drift, limb distortion, equipment clipping, abnormal fingers, over-smoothing, plastic skin, stiff acting, exaggerated flirty smile, mechanical narration, all slow motion, subtitles or watermarks.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/christmas-car-toe-tap-fashion-video"><img src="../assets/thumbs/christmas-car-toe-tap-fashion-video.jpg" alt="Christmas Car Toe-Tap Fashion Video" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/christmas-car-toe-tap-fashion-video">Christmas Car Toe-Tap Fashion Video</a></strong><br/>
       <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/dannywayli/status/2133731424809468034">x.com</a></sub><br/><sub>#Fashion #Close-Up #Night</sub><br/>
@@ -126,8 +274,6 @@ Simple fashion electronic beat: light early, intensity rises at 3.10 toe lift, ~
 Forbidden: door/steering wheel swapping sides, car moving, changing seats, extra foot or hand, tights disappearing, shoes, cup duplication or splatter. No cut before full occlusion, camera through car body, roll rocking back/forth, post-reveal transition, face swap, subtitles, watermark or platform UI.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/cyber-girlfriend-night-walk-pov"><img src="../assets/thumbs/cyber-girlfriend-night-walk-pov.jpg" alt="Cyber Girlfriend: Night Stroll POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/cyber-girlfriend-night-walk-pov">Cyber Girlfriend: Night Stroll POV</a></strong><br/>
@@ -148,6 +294,8 @@ Forbidden: door/steering wheel swapping sides, car moving, changing seats, extra
         <pre>Consistent character face and features throughout. POV selfie, girl lying sideways on bed, face pressed against a white fluffy pillow. Handheld phone, slight motion, fixed distance. She looks drowsy, blinking slowly, rubbing her face into the pillow, gripping it for comfort. Eyes close briefly then open, looking sleepy. Faint, sleepy smile, gentle gaze. Slow, natural, everyday night-time vlog style. Long dark brown hair, soft stray hairs moving with breath. Wearing off-white plush pajama with lace collar. Warm cozy bedroom, bedside lamp on, cup and skincare items visible. Seoul city night lights through window, twinkling, white curtain swaying. Soft dim warm lighting, authentic smartphone texture, slight film grain, photorealistic. No facial distortion, no morphing, no expressive over-acting, no rapid movement.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/candlelit-hotel-bed-lazy-gaze"><img src="../assets/thumbs/candlelit-hotel-bed-lazy-gaze.jpg" alt="Lazy Candlelit Gaze on Hotel Bed" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/candlelit-hotel-bed-lazy-gaze">Lazy Candlelit Gaze on Hotel Bed</a></strong><br/>
@@ -161,8 +309,6 @@ Loose strands of hair by her face stir gently with her breathing. On the backgro
 Avoid: facial distortion, face swap, altered features or face shape, exaggerated expressions, laughing out loud, large head turns, lifting head, getting up, rolling over, obscured or blurry face, extra hands, deformed fingers, fingers merging into face, twisted arms, dress deformation, missing necklace, overly fast or abrupt motion, heavy camera shake, unstable lighting, cartoon, plastic skin, over-smoothed skin.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/warm-smile-by-breezy-white-curtains"><img src="../assets/thumbs/warm-smile-by-breezy-white-curtains.jpg" alt="Warm Smile by Breezy White Curtains" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/warm-smile-by-breezy-white-curtains">Warm Smile by Breezy White Curtains</a></strong><br/>
@@ -254,6 +400,8 @@ Keep the division of labor between the hands, the ring and the beads each stayin
 No subtitles, stickers, speech bubbles, timecode, watermark, camera UI or end card. No camera cuts, no reverse angles, no pick-up shot of the food court, no auto-centering that keeps her locked in the middle. Keep the two moments her face drifts to the edge of frame, the one where the hand blocks the view, the one where the food is very close, and the final composition with the eyes cropped out. Camera moves stay at real-time speed; avoid slow motion, bouncing zooms, white flashes and fade-outs. Distant background lights keep natural defocus, with no star filters, colored bokeh balls or exaggerated rim light. No kiss sound effect, sitcom laugh or sudden accented drum hit at the end. Do not replay the earlier head tilts, and do not pull back to a full face at the last moment. Let her quietly hold that bite in her mouth, let the phone sit too close to her, let the song keep playing, and end the frame right there.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/glasses-girl-head-tilt-wink"><img src="../assets/thumbs/glasses-girl-head-tilt-wink.jpg" alt="Glasses Girl's Sweet Head-Tilt Wink" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/glasses-girl-head-tilt-wink">Glasses Girl's Sweet Head-Tilt Wink</a></strong><br/>
@@ -277,8 +425,6 @@ Second-by-second action and camera movement:
 Preserve realistic skin texture, pores, fine peach fuzz and natural light and shadow; lenses show no harsh reflections or distortion; no excessive skin smoothing, no plastic look, no obvious frame drops, and no facial feature distortion.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam"><img src="../assets/thumbs/night-snow-street-blonde-hair-toss-follow-cam.jpg" alt="Night Snow Toss and Hair Flip" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam">Night Snow Toss and Hair Flip</a></strong><br/>
@@ -374,6 +520,8 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
         <pre>9:16 vertical short video, 720×1280 resolution, 10 seconds duration, with live ambient sound and character dialogue audio, realistic live-action texture. Strict first-person POV: the camera is the boyfriend's eyes, iPhone candid lifestyle style with natural slight handheld shake, occasional organic soft focus, and casual framing. Female lead Lin Wantang follows the character reference image: a stunning East Asian beauty with long black hair, delicate features, fair skin, gentle and sweet aura, and a great figure. The boyfriend never appears on screen; only his hand or forearm may occasionally appear at the edge of the frame. No subtitles, no watermarks, no overlaid text effects. The storyline is intimate and flirtatious yet tasteful, never crossing boundaries, explicit, or deliberately revealing. Scene: watching the sunset on a rooftop, strong breeze, distant city skyline. Her long hair whips softly in the wind as she leans her head toward the camera (onto the boyfriend's shoulder), and the camera tilts slightly downward. She whispers softly: &quot;Let's watch every sunset together from now on, okay?&quot; Sound of wind, gentle and quiet. Highlight: her silhouette with windblown hair in the sunset afterglow.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/rooftop-sunset-back-hug-pov"><img src="../assets/thumbs/rooftop-sunset-back-hug-pov.jpg" alt="Rooftop Sunset Back Hug Boyfriend POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/rooftop-sunset-back-hug-pov">Rooftop Sunset Back Hug Boyfriend POV</a></strong><br/>
@@ -384,8 +532,6 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
         <pre>Authentic iPhone candid lifestyle shot. Strict first-person perspective throughout: the camera is the boyfriend's eyes, the boyfriend himself never appears on screen, and only his hands or forearms may occasionally enter the edge of the frame. Subject: a young East Asian beauty, her long black hair tinted golden-red by the setting sun, wearing a long dress with a flowing hem. Setting: rooftop at dusk, the sun slowly sinking as the sky shifts from golden-red to purple. Action: 0-2s: Facing away from the camera, she opens her arms into the wind, hair and skirt billowing as the sunset rims her in gold, looking like a painting. 2-4s: The camera steps closer; she turns back, her backlit smiling face warm and radiant. 4-6s: Both forearms enter the frame from behind and gently wrap around her waist; she leans back slightly, resting right in front of the camera (in the boyfriend's embrace). 6-10s: Together they watch the sun dip below the horizon as the sky shifts colors; she whispers, &quot;Let's come watch again tomorrow,&quot; and the camera gives a gentle nod (agreeing). Dialogue: &quot;Let's come watch again tomorrow.&quot; Audio: rooftop wind and faint distant city voices. No subtitles, watermarks, or logos.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov"><img src="../assets/thumbs/living-room-doodle-pouty-cheeks-pov.jpg" alt="Living Room Doodle Pouty Cheeks POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov">Living Room Doodle Pouty Cheeks POV</a></strong><br/>
@@ -406,6 +552,8 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
         <pre>9:16 vertical short video, 720×1280 resolution, 10 seconds duration, with live ambient sound and character dialogue audio, realistic live-action texture. Strict first-person POV: the camera is the boyfriend's eyes, iPhone candid lifestyle style with natural slight handheld shake, occasional organic soft focus, and casual framing. Female lead Lin Wantang follows the character reference image: a stunning East Asian beauty with long black hair, delicate features, fair skin, gentle and sweet aura, and a great figure. The boyfriend never appears on screen; only his hand or forearm may occasionally appear at the edge of the frame. No subtitles, no watermarks, no overlaid text effects. The storyline is intimate and flirtatious yet tasteful, never crossing boundaries, explicit, or deliberately revealing. Scene: seaside beach at sunset. Wearing a long white dress, she holds up her skirt and runs ahead, then suddenly looks back and calls out: &quot;Hurry up!&quot; The ocean breeze lifts the hem of her dress, her long hair flies in the wind, and her smile shines brighter than the setting sun. Sound of ocean waves, breathtakingly poetic. Highlight: the exact moment she looks back—white dress, sea breeze, and setting sun.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/late-night-rock-paper-scissors-pov"><img src="../assets/thumbs/late-night-rock-paper-scissors-pov.jpg" alt="Late Night Rock Paper Scissors POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/late-night-rock-paper-scissors-pov">Late Night Rock Paper Scissors POV</a></strong><br/>
@@ -416,8 +564,6 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
         <pre>Vertical 9:16, first-person boyfriend POV, continuing from the previous crayfish night episode. Late-night apartment living room, authentic iPhone candid lifestyle shot. Overall vibe: playful late-night post-snack rivalry—&quot;best two out of three, the winner gets to make one demand.&quot; Same young adult East Asian woman, wearing an oversized dark T-shirt, barefoot, hair loosely tied up, fired up to compete. [Strict Perspective Rule: strict first-person POV throughout; the camera is the boyfriend's eyes, the boyfriend himself never appears in frame, only his voice and laughter can be heard.] 0-2s: Half-cleared crayfish leftovers sit on the coffee table with two cans of cola in the middle. She sits cross-legged on the rug, gets a mischievous idea as her eyes dart, pats the empty spot beside her, and looks excitedly at the camera: &quot;Come on! Rock, paper, scissors, best two out of three—the winner gets to make any demand, anything at all!&quot; The camera (you) laughs and sits down, gently swaying. 2-5s: Round one: your hand and hers enter the frame together—&quot;Rock, paper, scissors!&quot; She throws paper, you throw rock; she wins. She pumps her fist with a quiet &quot;Yes!&quot; and bobs her head smugly. Round two: she throws scissors, you throw paper; she wins again! She leans close to the lens, raises an eyebrow, and draws out playfully: &quot;Oh my—what good luck,&quot; wagging a smug finger in front of you. 5-8s: The tiebreaker round; both get serious. She counts word by word: &quot;Three—two—one!&quot; Both hands shoot out at once: she throws rock, you throw paper, and you win! Laughing, you raise your winning hand and wave it in front of the camera. Her eyes go wide in disbelief and she immediately plays sore loser, waving her hands: &quot;No, no! That round doesn't count, my hand slipped, do-over!&quot; reaching out to grab your hand for another round. 8-10s: You (off-screen voice, low and chuckling) pin her hand down: &quot;A bet's a bet. Go ahead, any demand you want.&quot; She goes quiet for a second, her eyes flicking playfully, then leans close to the lens with a mischievous smile and lowers her voice: &quot;Then... peel shrimp for me for the rest of our lives.&quot; She gets shy and bursts out laughing right after saying it, reaching out to cover the camera lens like hiding her face in bashfulness; the shot ends in her laughter and the darkness of her palm. Character performance: the same young adult East Asian woman cycling through four beats—excited, smug, playfully cheating, and shy. Intimacy comes from hand-game interaction, leaning close to the lens, and the final sweet confession—pure childish couple sweetness, with no explicit or sexual actions. Camera language: iPhone main camera standard video mode, genuine handheld feel at seated eye level, subtle shake and focus breathing, slight follow-through motion on the throws, one continuous 10-second single take with no cuts. No gimbal smoothness, big zooms/pushes, orbiting shots, or slow motion. Environment motion: steady warm living room lighting; empty crayfish boxes and cola cans on the coffee table (one can popping open with a fizz); rug creases; loose hair strands swaying as she leans in. Audio: both shouting &quot;Rock, paper, scissors&quot; in unison, her cheerful &quot;Yes!&quot;, playful laughter as she protests, the fizz of a cola can opening, your low chuckle, her soft final line &quot;peel shrimp for me for the rest of our lives,&quot; and her laughter as she covers the lens. Constraints: strict first-person POV throughout, boyfriend never appears in frame; frequent hand visibility, strictly no deformed fingers, extra fingers, or distorted hands; no exaggerated hip-swaying runway poses, no rapid hair whipping, no deliberate pulling or exposing of clothing, no vulgar wardrobe malfunctions or explicit sexual content, no close-ups of chest or legs, no body proportion shifts, no clothing warping, no facial drift, no heavy skin smoothing, no cinematic shallow depth of field, no commercial ad photoshoot look.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/new-dress-playful-wink-chase-pov"><img src="../assets/thumbs/new-dress-playful-wink-chase-pov.jpg" alt="New Dress Playful Wink Chase POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/new-dress-playful-wink-chase-pov">New Dress Playful Wink Chase POV</a></strong><br/>
@@ -438,6 +584,8 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
         <pre>My girlfriend acting playfully affectionate and clingy toward me, intimate mood, handheld phone camera POV with natural slight shake.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/boyfriend-pov"><img src="../assets/thumbs/boyfriend-pov.jpg" alt="Boyfriend POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/boyfriend-pov">Boyfriend POV</a></strong><br/>
@@ -458,5 +606,7 @@ The expressions are natural and restrained, primarily subtle, conveying a sweet 
 Negative Constraints: No cuts, no scene changes, no teleportation; the boyfriend's face is not shown, nor is he fully featured on screen; the female lead's acting is not exaggerated, and she does not widen her eyes or grin; no text, no watermarks, no logos.</pre>
       </details>
     </td>
+    <td width="33.3%" valign="top"></td>
+    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
